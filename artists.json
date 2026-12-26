@@ -193,6 +193,109 @@
   ]
  },
  {
+  "id": "cyprus",
+  "artist": "George Perris",
+  "name": "George Perris",
+  "song": "",
+  "checked": "2026-12-26",
+  "intro": "A multilingual pop singer from Athens with a Greek father and a French mother, George Perris has shared stages in several countries and will sing for Cyprus in Burgas in 2027.",
+  "story": [
+   "George Perris was born in Athens in 1983 and started piano lessons at four. At 18 he was discovered by the composer Mimis Plessas, who took him on tour around Greece and Cyprus. His first album, “Kainourgia mou mera”, followed in 2005.",
+   "His career soon reached beyond Greece. He opened for Lara Fabian on her European tour, released the French-language album “Un souhait” in Canada in 2012 and, that same year, sang with the Boston Pops at Boston’s Symphony Hall.",
+   "He moves between languages on record too. “Picture This”, his first English-language album, arrived in 2014. In 2016 he made “Kivotos”, an album of Greek duets, with Mario Frangoulis, and 2020 brought the Greek album “Stathera sta oneira”.",
+   "Along the way he has also worked with Michel Legrand, Plácido Domingo and Tina Arena. He is a UNICEF Goodwill Ambassador, focusing on ending violence against children, and France has made him a Knight of the Order of Arts and Letters."
+  ],
+  "moments": [
+   {
+    "when": "2005",
+    "what": "Releases his first album, “Kainourgia mou mera”"
+   },
+   {
+    "when": "2012",
+    "what": "Releases “Un souhait” in Canada, with a Lara Fabian duet"
+   },
+   {
+    "when": "2014",
+    "what": "His first English-language album, “Picture This”"
+   },
+   {
+    "when": "2016",
+    "what": "Releases the duet album “Kivotos” with Mario Frangoulis"
+   },
+   {
+    "when": "Dec 2021",
+    "what": "Picked for the Recording Academy’s “Global Spin” series"
+   },
+   {
+    "when": "2022",
+    "what": "Named a UNICEF Goodwill Ambassador"
+   },
+   {
+    "when": "Nov 2026",
+    "what": "Announced as Cyprus’s singer for Eurovision 2027"
+   }
+  ],
+  "eurovision": [
+   "Cyprus’s broadcaster CyBC announced him on 4 November 2026, the first broadcaster to name a performer for the 2027 contest.",
+   "He was chosen through an evaluation involving expert committees from Cyprus and abroad.",
+   "CyBC received 341 songs from 25 countries for him, and a five-member committee began going through them.",
+   "A national final set for 6 February 2027 will pick his song, with jury and public votes counting half each."
+  ],
+  "songs": [
+   {
+    "title": "Ma solitude",
+    "by": "George Perris feat. Lara Fabian",
+    "year": "2012",
+    "why": "A duet from his French album “Un souhait”",
+    "apple": "https://music.apple.com/ie/album/ma-solitude-feat-lara-fabian/1560666222?i=1560666535"
+   },
+   {
+    "title": "Iliofania",
+    "by": "George Perris",
+    "year": "2017",
+    "why": "From his work with composer Evanthia Reboutsika",
+    "apple": "https://music.apple.com/ie/album/iliofania/1224298634?i=1224298660"
+   },
+   {
+    "title": "Kardia Koita",
+    "by": "George Perris feat. George Dalaras",
+    "year": "2020",
+    "why": "Opening theme of the Greek TV drama “Angeliki”",
+    "apple": "https://music.apple.com/ie/album/kardia-koita-feat-george-dalaras/1517180333?i=1517180339"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Eurovision.com",
+    "url": "https://www.eurovision.com/stories/cyprus-has-its-artist-for-burgas-2027/"
+   },
+   {
+    "name": "Eurovoix",
+    "url": "https://eurovoix.com/2026/12/18/cyprus-341-songs-received-for-eurovision-2027/"
+   },
+   {
+    "name": "Politis",
+    "url": "https://www.en.politis.com.cy/culture/music/1063061/george-perris-to-represent-cyprus-at-eurovision-2027"
+   },
+   {
+    "name": "Parapolitika",
+    "url": "https://www.parapolitika.gr/lifestyle/article/1816754/poios-einai-o-giorgos-perris-pou-tha-ekprosopisei-tin-kupro-stin-eurovision-2027-to-viografiko-tou"
+   },
+   {
+    "name": "Empneusi",
+    "url": "https://www.empneusi.gr/news/yorgos-perris-kardia-koita/"
+   },
+   {
+    "name": "Wikipedia (Greek)",
+    "url": "https://el.wikipedia.org/wiki/%CE%93%CE%B9%CF%8E%CF%81%CE%B3%CE%BF%CF%82_%CE%A0%CE%B5%CF%81%CF%81%CE%AE%CF%82"
+   },
+   {
+    "name": "Apple Music",
+    "url": "https://itunes.apple.com/search?term=George+Perris&entity=song&country=ie&limit=50"
+   }
+  ]
+ },
+ {
   "id": "united-kingdom",
   "artist": "Kamille",
   "name": "Kamille",
