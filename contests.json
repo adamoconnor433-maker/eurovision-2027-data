@@ -1,0 +1,34 @@
+{
+ "checked": "2026-12-26",
+ "contests": [],
+ "next": [
+  {
+   "series": "esc",
+   "year": 2027,
+   "city": "Burgas",
+   "country": "Bulgaria",
+   "when": "15 May 2027",
+   "date": "2027-05-15",
+   "note": "Semi-finals on 11 and 13 May."
+  },
+  {
+   "series": "jesc",
+   "year": 2027,
+   "city": "Yerevan",
+   "country": "Armenia",
+   "when": "December 2027",
+   "date": "",
+   "note": "The exact date is not announced yet."
+  },
+  {
+   "series": "asia",
+   "year": 2027,
+   "city": "",
+   "country": "",
+   "when": "",
+   "date": "",
+   "note": "No host or date has been announced for the next one."
+  }
+ ],
+ "sources": []
+}
