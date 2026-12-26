@@ -4,6 +4,7 @@
     python3 contests.py todo         what has to be done now
     python3 contests.py add FILE     checks one finished contest and saves it
     python3 contests.py next FILE    checks what is known about one coming contest and saves it
+    python3 contests.py lineup FILE  checks who sings in which semi-final of a coming contest and saves it
 
 Nothing is written if anything looks wrong.
 """
@@ -39,8 +40,9 @@ def load(path):
         return json.load(f)
 
 
-def save(book):
-    book["checked"] = str(today())
+def save(book, looked=True):
+    if looked:
+        book["checked"] = str(today())
     book["contests"].sort(key=lambda c: c["date"])
     tmp = OUT + ".new"
     with open(tmp, "w", encoding="utf-8") as f:
@@ -98,8 +100,104 @@ def todo():
         print("NEXT: look up the coming contests again. Known now:")
         for s in NAMES:
             print("  ", json.dumps(late.get(s, {"series": s}), ensure_ascii=False))
+    for n in book["next"]:
+        # The draw is about four months before the contest, the running order about six weeks.
+        if n["series"] != "esc" or not n.get("date"):
+            continue
+        left, have = (day(n["date"]) - today()).days, lineup_of(book, n["series"], n["year"])
+        if have is None and 4 <= left <= 120:
+            jobs += 1
+            print(f"LINEUP {n['series']} {n['year']}: which countries sing in which semi-final")
+        elif have and 4 <= left <= 60 and not ordered(have):
+            jobs += 1
+            print(f"ORDER {n['series']} {n['year']}: the running order of both semi-finals. Known now: {json.dumps(have, ensure_ascii=False)}")
     if not jobs:
         print("NOTHING TO DO")
+
+
+def lineup_of(book, series, year):
+    return next((l for l in book.get("lineups", []) if (l["series"], l["year"]) == (series, year)), None)
+
+
+def ordered(l):
+    return all("n" in s for z in ("S1", "S2") for s in l[z])
+
+
+def lineup(path):
+    new, book = load(path), load(OUT)
+    keys = {"series", "year", "S1", "S2", "F", "new_countries", "sources", "second"}
+    if not isinstance(new, dict) or set(new) != keys:
+        stop("the line-up must be one object with exactly these keys: " + " ".join(sorted(keys)))
+    due = next((n for n in book["next"] if (n["series"], n["year"]) == (new["series"], new["year"])), None)
+    if due is None or not due.get("date") or day(due["date"]) < today():
+        stop("this contest is not in the list of coming contests with a date")
+    never = new["new_countries"]
+    if not isinstance(never, list) or len(never) > 3 or any(not isinstance(c, str) for c in never):
+        stop("new_countries must be a list of at most 3 names")
+    for c in never:
+        text("new_countries", c, 40)
+    for z, low, high in (("S1", 10, 22), ("S2", 10, 22), ("F", 1, 8)):
+        rows = new[z]
+        if not isinstance(rows, list) or not low <= len(rows) <= high:
+            stop(f"{z} must have {low} to {high} countries")
+        for s in rows:
+            if not isinstance(s, dict) or not {"c"} <= set(s) <= ({"c", "h", "n"} if z != "F" else {"c"}):
+                stop(f"{z}: a country has a wrong key: {s}")
+            country(s["c"], never)
+            if "h" in s:
+                number(f"{s['c']} half", s["h"], 1, 2)
+        for k, what in (("h", "a half"), ("n", "a number")):
+            if 0 < sum(k in s for s in rows) < len(rows):
+                stop(f"{z}: some countries have {what} and others do not. Leave it out for all until it is known for all")
+        if rows and "n" in rows[0]:
+            if sorted(s["n"] for s in rows) != list(range(1, len(rows) + 1)):
+                stop(f"{z}: the running order must be 1 to {len(rows)}, each once")
+            if "h" in rows[0]:
+                hs = [s["h"] for s in sorted(rows, key=lambda s: s["n"])]
+                if hs != sorted(hs):
+                    stop(f"{z}: a country of the second half sings before one of the first")
+    names = [s["c"] for z in ("S1", "S2", "F") for s in new[z]]
+    if len(set(names)) != len(names):
+        stop("a country is in the line-up twice: " + ", ".join(sorted({c for c in names if names.count(c) > 1})))
+    if due["country"] and due["country"] not in {s["c"] for s in new["F"]}:
+        stop(f"the host, {due['country']}, goes straight to the final")
+    data = load(os.path.join(HERE, "data.json"))
+    part = {re.sub(r"\s*\(.*\)\s*$", "", x["country"]) for x in data["countryx"] if x.get("participation") == "Taking part"}
+    off = sorted(part ^ set(names))
+    if new["series"] == "esc" and new["year"] == 2027 and len(off) > 3:
+        stop("the line-up does not match the list of countries taking part: " + ", ".join(off[:10]))
+    if off:
+        print("NOTE: not the same as in data.json:", ", ".join(off))
+    old = lineup_of(book, new["series"], new["year"])
+    if old:
+        for z in ("S1", "S2", "F"):
+            moved = sorted({s["c"] for s in old[z]} - {s["c"] for s in new[z]})
+            if len(moved) > 2:
+                stop(f"{z}: these countries were there before and are not now: " + ", ".join(moved))
+        if ordered(old) and not ordered(new):
+            stop("the running order is known already, so it cannot be left out")
+    urls = new["sources"]
+    if not isinstance(urls, list) or not 2 <= len(urls) <= 6 or len({host(u) for u in urls}) < 2:
+        stop("sources must be 2 to 6 addresses on at least two different sites")
+    second = new["second"]
+    if not isinstance(second, dict) or set(second) != {"url", "S1", "S2", "F"} or second["url"] not in urls:
+        stop('second must be {"url": one of the sources, "S1": [names], "S2": [names], "F": [names]}')
+    for z in ("S1", "S2", "F"):
+        mine = [s["c"] for s in sorted(new[z], key=lambda s: s.get("n", 0))]
+        numbered = "n" in new[z][0]
+        if not isinstance(second[z], list) or (second[z] != mine if numbered else sorted(second[z]) != sorted(mine)):
+            stop(f"{z}: the two sites disagree" + (" about the running order (second must list the names in order)" if numbered else ": " + ", ".join(sorted(set(mine) ^ set(second[z]))[:8])))
+    kept = {k: new[k] for k in ("series", "year", "S1", "S2", "F")}
+    if old == kept:
+        print("NO CHANGE: this line-up is saved already")
+        return
+    book["lineups"] = [l for l in book.get("lineups", []) if l is not old] + [kept]
+    for u in urls:
+        s = {"name": f"{host(u)}: {NAMES[new['series']]} {new['year']}, semi-finals", "url": u}
+        if s not in book["sources"]:
+            book["sources"].append(s)
+    save(book, looked=False)
+    print(f"SAVED line-up {new['series']} {new['year']}: {len(new['S1'])} and {len(new['S2'])} in the semi-finals, {len(new['F'])} straight to the final" + (", with the running order" if ordered(kept) else ""))
 
 
 def places(where, rows, p, pt):
@@ -200,6 +298,7 @@ def add(path):
     book["contests"].append({k: new[k] for k in ("series", "year", "date", "city", "country")} | {"entries": clean})
     book["next"] = [n for n in book["next"] if n is not due] + [
         {"series": new["series"], "year": new["year"] + 1, "city": "", "country": "", "when": "", "date": "", "note": OPEN}]
+    book["lineups"] = [l for l in book.get("lineups", []) if (l["series"], l["year"]) != (new["series"], new["year"])]
     for u in urls:
         s = {"name": f"{host(u)}: {NAMES[new['series']]} {new['year']}", "url": u}
         if s not in book["sources"]:
@@ -252,8 +351,8 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     if a == ["todo"]:
         todo()
-    elif len(a) == 2 and a[0] in ("add", "next"):
-        (add if a[0] == "add" else ahead)(a[1])
+    elif len(a) == 2 and a[0] in ("add", "next", "lineup"):
+        {"add": add, "next": ahead, "lineup": lineup}[a[0]](a[1])
     else:
         print(__doc__)
         sys.exit(2)
