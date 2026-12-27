@@ -5,6 +5,7 @@
     python3 contests.py add FILE     checks one finished contest and saves it
     python3 contests.py next FILE    checks what is known about one coming contest and saves it
     python3 contests.py lineup FILE  checks who sings in which semi-final of a coming contest and saves it
+    python3 contests.py through FILE checks who went through from a semi-final and saves it
 
 Nothing is written if anything looks wrong.
 """
@@ -15,6 +16,7 @@ import re
 import sys
 import unicodedata
 import urllib.parse
+from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "contests.json")
@@ -27,6 +29,7 @@ North Macedonia, Norway, Philippines, Poland, Portugal, Romania, Russia, San Mar
 Montenegro, Slovakia, Slovenia, South Korea, Spain, Sweden, Switzerland, Thailand, Turkey, Ukraine, United
 Kingdom, Vatican City, Vietnam, Wales, Yugoslavia"""
 COUNTRIES = {c.strip() for c in COUNTRIES.replace("\n", " ").split(",")}
+THROUGH = 10  # countries that go through from each semi-final; change this by hand if the rules change
 OPEN = "No host or date has been announced for the next one."
 
 
@@ -111,8 +114,22 @@ def todo():
         elif have and 4 <= left <= 60 and not ordered(have):
             jobs += 1
             print(f"ORDER {n['series']} {n['year']}: the running order of both semi-finals. Known now: {json.dumps(have, ensure_ascii=False)}")
+        for semi in (1, 2):
+            if have and f"Q{semi}" not in have and voted(semi, n["year"]):
+                jobs += 1
+                print(f"THROUGH {n['series']} {n['year']} semi-final {semi}: which {THROUGH} of these went through: " + ", ".join(sorted(s["c"] for s in have[f"S{semi}"])))
     if not jobs:
         print("NOTHING TO DO")
+
+
+def voted(semi, year):
+    """A semi-final lasts about two hours. Before 100 minutes are over nobody can know the result."""
+    for r in load(os.path.join(HERE, "data.json"))["calendar"]:
+        if r["country"] == "Contest" and r["date"][:4] == str(year) and re.match(rf"Eurovision semi-final {semi}\b", r["event"]) and r.get("exact") == "Yes" and not r.get("superseded_by"):
+            t = re.match(r"(\d\d):(\d\d)", r["time_dublin"])
+            start = dt.datetime.combine(day(r["date"]), dt.time(int(t[1]), int(t[2])) if t else dt.time(20), ZoneInfo("Europe/Dublin"))
+            return dt.datetime.now(dt.timezone.utc) >= start + dt.timedelta(minutes=100)
+    return False
 
 
 def lineup_of(book, series, year):
@@ -188,6 +205,11 @@ def lineup(path):
         if not isinstance(second[z], list) or (second[z] != mine if numbered else sorted(second[z]) != sorted(mine)):
             stop(f"{z}: the two sites disagree" + (" about the running order (second must list the names in order)" if numbered else ": " + ", ".join(sorted(set(mine) ^ set(second[z]))[:8])))
     kept = {k: new[k] for k in ("series", "year", "S1", "S2", "F")}
+    for semi in (1, 2):
+        if old and f"Q{semi}" in old:
+            if not set(old[f"Q{semi}"]) <= {s["c"] for s in new[f"S{semi}"]}:
+                stop(f"S{semi}: a country that went through is missing")
+            kept[f"Q{semi}"] = old[f"Q{semi}"]
     if old == kept:
         print("NO CHANGE: this line-up is saved already")
         return
@@ -198,6 +220,44 @@ def lineup(path):
             book["sources"].append(s)
     save(book, looked=False)
     print(f"SAVED line-up {new['series']} {new['year']}: {len(new['S1'])} and {len(new['S2'])} in the semi-finals, {len(new['F'])} straight to the final" + (", with the running order" if ordered(kept) else ""))
+
+
+def through(path):
+    new, book = load(path), load(OUT)
+    keys = {"series", "year", "semi", "through", "sources", "second"}
+    if not isinstance(new, dict) or set(new) != keys:
+        stop("needs exactly these keys: " + " ".join(sorted(keys)))
+    have, semi = lineup_of(book, new["series"], new["year"]), new["semi"]
+    if have is None or type(semi) is not int or semi not in (1, 2):
+        stop("this contest has no saved line-up, or semi is not 1 or 2")
+    if not voted(semi, new["year"]):
+        stop("that semi-final cannot be over yet")
+    urls, second = new["sources"], new["second"]
+    if not isinstance(urls, list) or not 2 <= len(urls) <= 6 or len({host(u) for u in urls}) < 2:
+        stop("sources must be 2 to 6 addresses on at least two different sites")
+    if not isinstance(second, dict) or set(second) != {"url", "through"} or second["url"] not in urls:
+        stop('second must be {"url": one of the sources, "through": [names]}')
+    sang = {s["c"] for s in have[f"S{semi}"]}
+    for names in (new["through"], second["through"]):
+        if not isinstance(names, list) or any(not isinstance(c, str) for c in names) or len(names) != THROUGH or len(set(names)) != THROUGH:
+            stop(f"through must be {THROUGH} different countries")
+        if set(names) - sang:
+            stop(f"not in semi-final {semi}: " + ", ".join(sorted(set(names) - sang)))
+    if set(new["through"]) != set(second["through"]):
+        stop("the two sites disagree about: " + ", ".join(sorted(set(new["through"]) ^ set(second["through"]))))
+    names = sorted(new["through"])
+    if have.get(f"Q{semi}") == names:
+        print("NO CHANGE: this result is saved already")
+        return
+    if f"Q{semi}" in have:
+        print("NOTE: this replaces", ", ".join(have[f"Q{semi}"]))
+    have[f"Q{semi}"] = names
+    for u in urls:
+        s = {"name": f"{host(u)}: {NAMES[new['series']]} {new['year']}, semi-final {semi}", "url": u}
+        if s not in book["sources"]:
+            book["sources"].append(s)
+    save(book, looked=False)
+    print(f"SAVED semi-final {semi} of {new['series']} {new['year']}: " + ", ".join(names))
 
 
 def places(where, rows, p, pt):
@@ -351,8 +411,8 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     if a == ["todo"]:
         todo()
-    elif len(a) == 2 and a[0] in ("add", "next", "lineup"):
-        {"add": add, "next": ahead, "lineup": lineup}[a[0]](a[1])
+    elif len(a) == 2 and a[0] in ("add", "next", "lineup", "through"):
+        {"add": add, "next": ahead, "lineup": lineup, "through": through}[a[0]](a[1])
     else:
         print(__doc__)
         sys.exit(2)
