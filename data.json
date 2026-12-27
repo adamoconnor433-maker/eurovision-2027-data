@@ -454,15 +454,15 @@
   {
    "id": "poland",
    "country": "Poland",
-   "method": "National final: Krajowe Preselekcje, SMS televote. Twelve finalists, live TV final Fri 12 Feb.",
-   "status": "Twelve finalists after a second wildcard on 23 Dec. Final Fri 12 Feb, decided by SMS televote.",
+   "method": "National final: Krajowe Preselekcje, SMS televote. Thirteen finalists, live TV final Fri 12 Feb.",
+   "status": "Thirteen finalists after a third wildcard on 26 Dec. Final Fri 12 Feb, decided by SMS televote.",
    "broadcaster": "TVP",
    "method_confirmed": "Yes",
-   "source": "https://www.tvp.info/96829438/eurowizja-2027-lista-uczestnikow-ii-etapu-krajowych-preselekcji-wiadomo-kto-powalczy-o-final ; https://www.eurovision.com/stories/poland-to-select-for-burgas-2027-via-national-final/ ; https://eurovoix.com/2026/12/20/poland-krajowe-preselekcje-do-eurowizji-2027-finalists-revealed/ ; https://eurovoix.com/2026/12/21/poland-saszan-awarded-wildcard-krajowe-preselekcje-do-eurowizji-2027/ ; https://eurovoix.com/2026/12/23/poland-emmeth-olica-awarded-wildcard-krajowe-preselekcje-do-eurowizji-2027/",
+   "source": "https://www.tvp.info/96829438/eurowizja-2027-lista-uczestnikow-ii-etapu-krajowych-preselekcji-wiadomo-kto-powalczy-o-final ; https://www.eurovision.com/stories/poland-to-select-for-burgas-2027-via-national-final/ ; https://eurovoix.com/2026/12/20/poland-krajowe-preselekcje-do-eurowizji-2027-finalists-revealed/ ; https://eurovoix.com/2026/12/21/poland-saszan-awarded-wildcard-krajowe-preselekcje-do-eurowizji-2027/ ; https://eurovoix.com/2026/12/23/poland-emmeth-olica-awarded-wildcard-krajowe-preselekcje-do-eurowizji-2027/ ; https://eurovoix.com/2026/12/26/karolina-leszko-awarded-final-wildcard-for-krajowe-preselekcje-do-eurowizji-2027/",
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
-   "verified": "2026-12-24",
+   "verified": "2026-12-27",
    "tag": "CONFIRMED"
   },
   {
@@ -4011,6 +4011,21 @@
    "tag": "CONFIRMED"
   },
   {
+   "id": "pl-20",
+   "country": "Poland",
+   "artist": "Karolina Leszko",
+   "title": "Do I Ever Cross Your Mind",
+   "writers": "NOT FOUND",
+   "announced": "26 Dec 2026 (wildcard)",
+   "released": "NOT FOUND",
+   "performed": "No",
+   "outcome": "Finalist (wildcard, 26 Dec). Final Fri 12 Feb.",
+   "stage": "Krajowe Preselekcje 2027 (final, wildcard)",
+   "source": "https://eurovoix.com/2026/12/26/karolina-leszko-awarded-final-wildcard-for-krajowe-preselekcje-do-eurowizji-2027/",
+   "verified": "2026-12-27",
+   "tag": "CONFIRMED"
+  },
+  {
    "id": "pt-01",
    "country": "Portugal",
    "artist": "Aris",
@@ -6086,6 +6101,12 @@
    "direct": "https://www.youtube.com/watch?v=qOCX9HEUv1w",
    "watch": "https://www.youtube.com/results?search_query=Emmeth+%26+Olica+Crawling+Out",
    "nf_flag": "No",
+   "esc_flag": "Unchecked"
+  },
+  {
+   "id": "pl-20",
+   "watch": "https://www.youtube.com/results?search_query=Karolina+Leszko+Do+I+Ever+Cross+Your+Mind",
+   "nf_flag": "Unchecked",
    "esc_flag": "Unchecked"
   },
   {
@@ -8959,8 +8980,8 @@
  "run": [
   {
    "id": "latest",
-   "at": "2026-12-27T07:34:05Z",
-   "at_label": "Sun 27 Dec 2026, 07:34 Dublin",
+   "at": "2026-12-27T17:34:31Z",
+   "at_label": "Sun 27 Dec 2026, 17:34 Dublin",
    "run_kind": "scheduled"
   },
   {
