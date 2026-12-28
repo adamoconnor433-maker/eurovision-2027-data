@@ -12,7 +12,7 @@
    "grp": "EBU list",
    "artist_confirmed": "Yes",
    "selection_done": "Yes",
-   "verified": "2026-12-21",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -74,16 +74,16 @@
   {
    "id": "belgium",
    "country": "Belgium",
-   "method": "Internal selection.",
-   "status": "No artist yet.",
+   "method": "Internal selection by VRT.",
+   "status": "VRT picks the act itself this year. No artist confirmed yet.",
    "broadcaster": "VRT",
-   "method_confirmed": "No",
-   "source": "https://esctoday.com/209520/belgium-camille-reportedly-selected-for-eurovision-2027/",
+   "method_confirmed": "Yes",
+   "source": "https://eurovoix.com/2026/11/28/belgium-camille-approached-eurovision-2027/ ; https://escxtra.com/2026/10/07/vrt-confirms-belgiums-eurovision-2027-participation/ ; https://eurovisionworld.com/national/2027 ; https://esctoday.com/209520/belgium-camille-reportedly-selected-for-eurovision-2027/",
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
-   "verified": "2026-12-12",
-   "tag": "RUMOUR"
+   "verified": "2026-12-28",
+   "tag": "CONFIRMED"
   },
   {
    "id": "bulgaria",
@@ -111,7 +111,7 @@
    "grp": "EBU list",
    "artist_confirmed": "Yes",
    "selection_done": "No",
-   "verified": "2026-12-12",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -125,7 +125,7 @@
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
-   "verified": "2026-12-24",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -140,7 +140,7 @@
    "grp": "EBU list",
    "artist_confirmed": "Yes",
    "selection_done": "No",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -168,7 +168,7 @@
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
-   "verified": "2026-12-17",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -182,7 +182,7 @@
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
-   "verified": "2026-12-12",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -196,7 +196,7 @@
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
-   "verified": "2026-12-17",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -220,11 +220,11 @@
    "status": "Nothing announced yet.",
    "broadcaster": "GPB",
    "method_confirmed": "No",
-   "source": "https://thateurovisionsite.com/2026/08/31/eurovision-2027-update/",
+   "source": "https://eurovoix.com/2026/09/24/georgia-eurovision-2027-confirmed/ ; https://thateurovisionsite.com/2026/08/31/eurovision-2027-update/",
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
-   "verified": "2026-12-12",
+   "verified": "2026-12-28",
    "tag": "RUMOUR"
   },
   {
@@ -238,7 +238,7 @@
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
-   "verified": "2026-12-21",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -252,7 +252,7 @@
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -303,13 +303,13 @@
    "method": "Artist chosen on the talent show HaKokhav HaBa (KAN). Song picked by a committee.",
    "status": "Artist chosen on HaKokhav HaBa (started 15 Nov, ends Jan–Feb). Song picked by a committee.",
    "broadcaster": "KAN",
-   "method_confirmed": "No",
-   "source": "https://esctoday.com/206292/israel-kan-confirms-participation-at-eurovision-2027/ ; https://eurovoix.com/2026/07/12/israel-eurovision-2027-participation/ ; https://en.euromix.co.il/2026/11/15/hakokhav-haba-2027-begins-first-audition-episode-highlights/",
+   "method_confirmed": "Yes",
+   "source": "https://eurovisionworld.com/national/israel/hakokhav-haba-2027 ; https://esctoday.com/206292/israel-kan-confirms-participation-at-eurovision-2027/ ; https://eurovoix.com/2026/07/12/israel-eurovision-2027-participation/ ; https://en.euromix.co.il/2026/11/15/hakokhav-haba-2027-begins-first-audition-episode-highlights/",
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
-   "verified": "2026-12-17",
-   "tag": "REPORTED"
+   "verified": "2026-12-28",
+   "tag": "CONFIRMED"
   },
   {
    "id": "italy",
@@ -322,21 +322,21 @@
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
-   "verified": "2026-12-24",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
    "id": "latvia",
    "country": "Latvia",
    "method": "National final: Supernova, Sat 6 Feb, Xiaomi Arena, Riga (19:00 Dublin). Round 1 is 50% jury, 50% public and picks 3; the superfinal is 100% public.",
-   "status": "16 acts and songs named, plus a wildcard from the duels (5–13 Jan).",
+   "status": "16 acts and songs named. Eight more duel for one last place, 5–13 Jan.",
    "broadcaster": "LSM",
    "method_confirmed": "Yes",
    "source": "https://eurovoix.com/2026/11/20/%F0%9F%87%B1%F0%9F%87%BB-latvia-supernova-2027-finalists-announced/ ; https://esctoday.com/209342/latvia-supernova-2027-finalists-revealed/ ; https://eurovisionworld.com/national/latvia/supernova-2027 ; https://eurovoix.com/2026/12/10/all-mezonigie-dueli-songs-released-in-full/",
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -350,21 +350,21 @@
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
-   "verified": "2026-12-26",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
    "id": "luxembourg",
    "country": "Luxembourg",
    "method": "National final: Luxembourg Song Contest, Sat 30 Jan, Rockhal, Esch-Belval (19:00 Dublin).",
-   "status": "8 artists named. Songs out 8 Jan, final Sat 30 Jan.",
+   "status": "8 artists named, songs out 8 Jan. Final Sat 30 Jan.",
    "broadcaster": "RTL",
    "method_confirmed": "Yes",
    "source": "https://eurovoix.com/2026/09/01/the-eurovision-song-contest-2027-season-commences/ ; https://eurovisionworld.com/national/luxembourg/luxembourg-song-contest-2027 ; https://eurovisionworld.com/eurovision/calendar",
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -378,7 +378,7 @@
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -392,21 +392,21 @@
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
-   "verified": "2026-12-22",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
    "id": "montenegro",
    "country": "Montenegro",
    "method": "Internal selection by RTCG, no televised final. Public call for songs, then a committee decides.",
-   "status": "RTCG approved the rules on 22 Dec. Open call within five days, open 20 days. Act not named yet.",
+   "status": "The call for songs was due to open on 28 Dec and lasts 20 days. Act not named yet.",
    "broadcaster": "RTCG",
    "method_confirmed": "Yes",
-   "source": "https://eurovoix.com/2026/12/24/montenegro-rules-for-eurovision-2027-internal-selection-revealed/ ; https://eurovoix.com/2026/12/11/montenegro-montesong-2027-no-longer-taking-place-eurovision-2027-participation-in-doubt/",
+   "source": "https://eurovoix.com/2026/12/28/today-montenegro-launches-its-eurovision-2027-search/ ; https://eurovoix.com/2026/12/24/montenegro-rules-for-eurovision-2027-internal-selection-revealed/ ; https://eurovoix.com/2026/12/11/montenegro-montesong-2027-no-longer-taking-place-eurovision-2027-participation-in-doubt/",
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
-   "verified": "2026-12-24",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -448,7 +448,7 @@
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
-   "verified": "2026-12-17",
+   "verified": "2026-12-28",
    "tag": "REPORTED"
   },
   {
@@ -462,7 +462,7 @@
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
-   "verified": "2026-12-27",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -476,7 +476,7 @@
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
-   "verified": "2026-12-17",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -490,7 +490,7 @@
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
-   "verified": "2026-12-22",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -499,13 +499,13 @@
    "method": "National final: San Marino Song Contest. Semi-finals Wed 3 and Thu 4 Mar, final Sat 6 Mar, Teatro Nuovo, Dogana.",
    "status": "Semi-finals 3–4 Mar, final Sat 6 Mar. Participants not named yet.",
    "broadcaster": "SMRTV",
-   "method_confirmed": "No",
-   "source": "https://escxtra.com/2026/08/04/san-marino-song-contest-2027-to-take-place-march-6/ ; https://thateurovisionsite.com/2026/08/04/smrtv-open-submissions-for-2027-song-contest/ ; https://thateurovisionsite.com/2026/11/21/san-marino-song-contest-2027-500-applications/",
+   "method_confirmed": "Yes",
+   "source": "https://eurovisionworld.com/national/san-marino/2027 ; https://escxtra.com/2026/08/04/san-marino-song-contest-2027-to-take-place-march-6/ ; https://thateurovisionsite.com/2026/08/04/smrtv-open-submissions-for-2027-song-contest/ ; https://thateurovisionsite.com/2026/11/21/san-marino-song-contest-2027-500-applications/",
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
-   "verified": "2026-12-17",
-   "tag": "REPORTED"
+   "verified": "2026-12-28",
+   "tag": "CONFIRMED"
   },
   {
    "id": "serbia",
@@ -518,7 +518,7 @@
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
-   "verified": "2026-12-24",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -561,7 +561,7 @@
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -585,11 +585,11 @@
    "status": "All eight finalists named; Melos won the public vote on 23 Dec. Final Fri 12 Feb.",
    "broadcaster": "Suspilne",
    "method_confirmed": "Yes",
-   "source": "https://eurovoix.com/2026/12/23/melos-win-the-vidbir-2027-wildcard/ ; https://eurovoix.com/2026/12/21/ukraine-vidbir-2027-to-be-held-on-february-12-and-14/ ; https://escxtra.com/2026/12/21/suspilne-confirms-vidbir-2027-will-take-place-on-february-12/ ; https://eurovoix.com/2026/12/17/ukraine-vidbir-2027-wildcard-voting-opens/",
+   "source": "https://eurovisionworld.com/national/ukraine/vidbir-2027 ; https://eurovoix.com/2026/12/23/melos-win-the-vidbir-2027-wildcard/ ; https://eurovoix.com/2026/12/21/ukraine-vidbir-2027-to-be-held-on-february-12-and-14/ ; https://escxtra.com/2026/12/21/suspilne-confirms-vidbir-2027-will-take-place-on-february-12/ ; https://eurovoix.com/2026/12/17/ukraine-vidbir-2027-wildcard-voting-opens/",
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
-   "verified": "2026-12-24",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -604,7 +604,7 @@
    "grp": "EBU list",
    "artist_confirmed": "Yes",
    "selection_done": "No",
-   "verified": "2026-12-12",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   }
  ],
@@ -1599,15 +1599,15 @@
    "id": "al-214",
    "country": "Albania",
    "artist": "Josif Gjipali & Ardita Meni",
-   "title": "Çfarë jemi pe pa dashuri",
+   "title": "Çfarë jemi ne pa dashuri",
    "writers": "Writers (ESCXTRA 4 Dec): Enis Mullaj, Eriona Rushiti",
    "announced": "Artists 9 Oct; song details 20-26 Nov",
    "released": "Not in full (snippets 2 Dec)",
    "performed": "Scheduled night 2, 18 Dec; not confirmed performed",
    "outcome": "4th in the FiK 65 final: 38 points (jury 15, televote 23).",
    "stage": "FiK 65 night 2 (#14), 18 Dec",
-   "source": "https://eurovoix.com/2026/12/18/albania-full-list-of-festivali-i-kenges-65-finalists-revealed/",
-   "verified": "2026-12-21",
+   "source": "https://eurovisionworld.com/national/albania/festivali-i-kenges-65-2027 ; https://en.wikipedia.org/wiki/Festivali_i_K%C3%ABng%C3%ABs_65 ; https://eurovoix.com/2026/12/18/albania-full-list-of-festivali-i-kenges-65-finalists-revealed/",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -1659,15 +1659,15 @@
    "id": "ee-04",
    "country": "Estonia",
    "artist": "Kerli Kivilaan",
-   "title": "When the World Is Over (conflict C1)",
+   "title": "When the World Is Over",
    "writers": "Music: Kerli Kivilaan, Gevin Niglas. Lyrics: Kerli Kivilaan",
    "announced": "Late Oct 2026 (day NOT FOUND)",
    "released": "2026-11-27",
    "performed": "Not yet",
    "outcome": "Pending",
    "stage": "Eesti Laul 2027 (final 30 Jan)",
-   "source": "https://news.err.ee/1610209894/all-12-eesti-laul-2027-competing-songs-and-music-videos-released",
-   "verified": "2026-12-12",
+   "source": "https://eurovisionworld.com/national/estonia/eesti-laul-2027 ; https://news.err.ee/1610209894/all-12-eesti-laul-2027-competing-songs-and-music-videos-released",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -3171,6 +3171,118 @@
    "tag": "CONFIRMED"
   },
   {
+   "id": "lu-01",
+   "country": "Luxembourg",
+   "artist": "Debbie M",
+   "writers": "NOT FOUND",
+   "announced": "17 Nov 2026",
+   "released": "NOT FOUND",
+   "performed": "Not yet",
+   "outcome": "Pending",
+   "stage": "Luxembourg Song Contest 2027 (final 30 Jan)",
+   "source": "https://eurovisionworld.com/national/luxembourg/luxembourg-song-contest-2027 ; https://en.wikipedia.org/wiki/Luxembourg_in_the_Eurovision_Song_Contest_2027",
+   "verified": "2026-12-28",
+   "tag": "CONFIRMED"
+  },
+  {
+   "id": "lu-02",
+   "country": "Luxembourg",
+   "artist": "Hugo One",
+   "writers": "NOT FOUND",
+   "announced": "17 Nov 2026",
+   "released": "NOT FOUND",
+   "performed": "Not yet",
+   "outcome": "Pending",
+   "stage": "Luxembourg Song Contest 2027 (final 30 Jan)",
+   "source": "https://eurovisionworld.com/national/luxembourg/luxembourg-song-contest-2027 ; https://en.wikipedia.org/wiki/Luxembourg_in_the_Eurovision_Song_Contest_2027",
+   "verified": "2026-12-28",
+   "tag": "CONFIRMED"
+  },
+  {
+   "id": "lu-03",
+   "country": "Luxembourg",
+   "artist": "Jaya",
+   "writers": "NOT FOUND",
+   "announced": "17 Nov 2026",
+   "released": "NOT FOUND",
+   "performed": "Not yet",
+   "outcome": "Pending",
+   "stage": "Luxembourg Song Contest 2027 (final 30 Jan)",
+   "source": "https://eurovisionworld.com/national/luxembourg/luxembourg-song-contest-2027 ; https://en.wikipedia.org/wiki/Luxembourg_in_the_Eurovision_Song_Contest_2027",
+   "verified": "2026-12-28",
+   "tag": "CONFIRMED"
+  },
+  {
+   "id": "lu-04",
+   "country": "Luxembourg",
+   "artist": "Kim",
+   "writers": "NOT FOUND",
+   "announced": "17 Nov 2026",
+   "released": "NOT FOUND",
+   "performed": "Not yet",
+   "outcome": "Pending",
+   "stage": "Luxembourg Song Contest 2027 (final 30 Jan)",
+   "source": "https://eurovisionworld.com/national/luxembourg/luxembourg-song-contest-2027 ; https://en.wikipedia.org/wiki/Luxembourg_in_the_Eurovision_Song_Contest_2027",
+   "verified": "2026-12-28",
+   "tag": "CONFIRMED"
+  },
+  {
+   "id": "lu-05",
+   "country": "Luxembourg",
+   "artist": "Layso Roy",
+   "writers": "NOT FOUND",
+   "announced": "17 Nov 2026",
+   "released": "NOT FOUND",
+   "performed": "Not yet",
+   "outcome": "Pending",
+   "stage": "Luxembourg Song Contest 2027 (final 30 Jan)",
+   "source": "https://eurovisionworld.com/national/luxembourg/luxembourg-song-contest-2027 ; https://en.wikipedia.org/wiki/Luxembourg_in_the_Eurovision_Song_Contest_2027",
+   "verified": "2026-12-28",
+   "tag": "CONFIRMED"
+  },
+  {
+   "id": "lu-06",
+   "country": "Luxembourg",
+   "artist": "Maya Maunet",
+   "writers": "NOT FOUND",
+   "announced": "17 Nov 2026",
+   "released": "NOT FOUND",
+   "performed": "Not yet",
+   "outcome": "Pending",
+   "stage": "Luxembourg Song Contest 2027 (final 30 Jan)",
+   "source": "https://eurovisionworld.com/national/luxembourg/luxembourg-song-contest-2027 ; https://en.wikipedia.org/wiki/Luxembourg_in_the_Eurovision_Song_Contest_2027",
+   "verified": "2026-12-28",
+   "tag": "CONFIRMED"
+  },
+  {
+   "id": "lu-07",
+   "country": "Luxembourg",
+   "artist": "Patricia Venâncio",
+   "writers": "NOT FOUND",
+   "announced": "17 Nov 2026",
+   "released": "NOT FOUND",
+   "performed": "Not yet",
+   "outcome": "Pending",
+   "stage": "Luxembourg Song Contest 2027 (final 30 Jan)",
+   "source": "https://eurovisionworld.com/national/luxembourg/luxembourg-song-contest-2027 ; https://en.wikipedia.org/wiki/Luxembourg_in_the_Eurovision_Song_Contest_2027",
+   "verified": "2026-12-28",
+   "tag": "CONFIRMED"
+  },
+  {
+   "id": "lu-08",
+   "country": "Luxembourg",
+   "artist": "Perrine Thomas",
+   "writers": "NOT FOUND",
+   "announced": "17 Nov 2026",
+   "released": "NOT FOUND",
+   "performed": "Not yet",
+   "outcome": "Pending",
+   "stage": "Luxembourg Song Contest 2027 (final 30 Jan)",
+   "source": "https://eurovisionworld.com/national/luxembourg/luxembourg-song-contest-2027 ; https://en.wikipedia.org/wiki/Luxembourg_in_the_Eurovision_Song_Contest_2027",
+   "verified": "2026-12-28",
+   "tag": "CONFIRMED"
+  },
+  {
    "id": "lv-01",
    "country": "Latvia",
    "artist": "Aģentūra",
@@ -3408,6 +3520,126 @@
    "stage": "Supernova 2027 (final 6 Feb)",
    "source": "https://eurovoix.com/2026/11/20/%F0%9F%87%B1%F0%9F%87%BB-latvia-supernova-2027-finalists-announced/ ; https://esctoday.com/209342/latvia-supernova-2027-finalists-revealed/ ; https://eurovisionworld.com/national/latvia/supernova-2027",
    "verified": "2026-12-18",
+   "tag": "CONFIRMED"
+  },
+  {
+   "id": "lv-17",
+   "country": "Latvia",
+   "artist": "Annija Putniņa",
+   "title": "Higher",
+   "writers": "NOT FOUND",
+   "announced": "8 Dec 2026 (ESCXTRA)",
+   "released": "NOT FOUND",
+   "performed": "Not yet",
+   "outcome": "Pending",
+   "stage": "Supernova 2027 wildcard duels (5–13 Jan, one goes to the final)",
+   "source": "https://eurovisionworld.com/national/latvia/supernova-2027 ; https://eurovoix.com/2026/12/10/all-mezonigie-dueli-songs-released-in-full/ ; https://escxtra.com/2026/12/08/eight-acts-announced-for-mezonigie-dueli-wildcard-round-of-supernova-2027/",
+   "verified": "2026-12-28",
+   "tag": "CONFIRMED"
+  },
+  {
+   "id": "lv-18",
+   "country": "Latvia",
+   "artist": "Cherry Makes Waves & Madara",
+   "title": "Roots",
+   "writers": "NOT FOUND",
+   "announced": "8 Dec 2026 (ESCXTRA)",
+   "released": "NOT FOUND",
+   "performed": "Not yet",
+   "outcome": "Pending",
+   "stage": "Supernova 2027 wildcard duels (5–13 Jan, one goes to the final)",
+   "source": "https://eurovisionworld.com/national/latvia/supernova-2027 ; https://eurovoix.com/2026/12/10/all-mezonigie-dueli-songs-released-in-full/ ; https://escxtra.com/2026/12/08/eight-acts-announced-for-mezonigie-dueli-wildcard-round-of-supernova-2027/",
+   "verified": "2026-12-28",
+   "tag": "CONFIRMED"
+  },
+  {
+   "id": "lv-19",
+   "country": "Latvia",
+   "artist": "Danny Silver",
+   "title": "Freak Show",
+   "writers": "NOT FOUND",
+   "announced": "8 Dec 2026 (ESCXTRA)",
+   "released": "NOT FOUND",
+   "performed": "Not yet",
+   "outcome": "Pending",
+   "stage": "Supernova 2027 wildcard duels (5–13 Jan, one goes to the final)",
+   "source": "https://eurovisionworld.com/national/latvia/supernova-2027 ; https://eurovoix.com/2026/12/10/all-mezonigie-dueli-songs-released-in-full/ ; https://escxtra.com/2026/12/08/eight-acts-announced-for-mezonigie-dueli-wildcard-round-of-supernova-2027/",
+   "verified": "2026-12-28",
+   "tag": "CONFIRMED"
+  },
+  {
+   "id": "lv-20",
+   "country": "Latvia",
+   "artist": "Medus",
+   "title": "Acīm tavējām",
+   "writers": "NOT FOUND",
+   "announced": "8 Dec 2026 (ESCXTRA)",
+   "released": "NOT FOUND",
+   "performed": "Not yet",
+   "outcome": "Pending",
+   "stage": "Supernova 2027 wildcard duels (5–13 Jan, one goes to the final)",
+   "source": "https://eurovisionworld.com/national/latvia/supernova-2027 ; https://eurovoix.com/2026/12/10/all-mezonigie-dueli-songs-released-in-full/ ; https://escxtra.com/2026/12/08/eight-acts-announced-for-mezonigie-dueli-wildcard-round-of-supernova-2027/",
+   "verified": "2026-12-28",
+   "tag": "CONFIRMED"
+  },
+  {
+   "id": "lv-21",
+   "country": "Latvia",
+   "artist": "Pėrle",
+   "title": "Diva",
+   "writers": "NOT FOUND",
+   "announced": "8 Dec 2026 (ESCXTRA)",
+   "released": "NOT FOUND",
+   "performed": "Not yet",
+   "outcome": "Pending",
+   "stage": "Supernova 2027 wildcard duels (5–13 Jan, one goes to the final)",
+   "source": "https://eurovisionworld.com/national/latvia/supernova-2027 ; https://eurovoix.com/2026/12/10/all-mezonigie-dueli-songs-released-in-full/ ; https://escxtra.com/2026/12/08/eight-acts-announced-for-mezonigie-dueli-wildcard-round-of-supernova-2027/",
+   "verified": "2026-12-28",
+   "tag": "CONFIRMED"
+  },
+  {
+   "id": "lv-22",
+   "country": "Latvia",
+   "artist": "Rick Feds & Anodyne",
+   "title": "Lose It All",
+   "writers": "NOT FOUND",
+   "announced": "8 Dec 2026 (ESCXTRA)",
+   "released": "NOT FOUND",
+   "performed": "Not yet",
+   "outcome": "Pending",
+   "stage": "Supernova 2027 wildcard duels (5–13 Jan, one goes to the final)",
+   "source": "https://eurovisionworld.com/national/latvia/supernova-2027 ; https://eurovoix.com/2026/12/10/all-mezonigie-dueli-songs-released-in-full/ ; https://escxtra.com/2026/12/08/eight-acts-announced-for-mezonigie-dueli-wildcard-round-of-supernova-2027/",
+   "verified": "2026-12-28",
+   "tag": "CONFIRMED"
+  },
+  {
+   "id": "lv-23",
+   "country": "Latvia",
+   "artist": "Signia",
+   "title": "Overgrown",
+   "writers": "NOT FOUND",
+   "announced": "8 Dec 2026 (ESCXTRA)",
+   "released": "NOT FOUND",
+   "performed": "Not yet",
+   "outcome": "Pending",
+   "stage": "Supernova 2027 wildcard duels (5–13 Jan, one goes to the final)",
+   "source": "https://eurovisionworld.com/national/latvia/supernova-2027 ; https://eurovoix.com/2026/12/10/all-mezonigie-dueli-songs-released-in-full/ ; https://escxtra.com/2026/12/08/eight-acts-announced-for-mezonigie-dueli-wildcard-round-of-supernova-2027/",
+   "verified": "2026-12-28",
+   "tag": "CONFIRMED"
+  },
+  {
+   "id": "lv-24",
+   "country": "Latvia",
+   "artist": "Whack!",
+   "title": "Night Ride",
+   "writers": "NOT FOUND",
+   "announced": "8 Dec 2026 (ESCXTRA)",
+   "released": "NOT FOUND",
+   "performed": "Not yet",
+   "outcome": "Pending",
+   "stage": "Supernova 2027 wildcard duels (5–13 Jan, one goes to the final)",
+   "source": "https://eurovisionworld.com/national/latvia/supernova-2027 ; https://eurovoix.com/2026/12/10/all-mezonigie-dueli-songs-released-in-full/ ; https://escxtra.com/2026/12/08/eight-acts-announced-for-mezonigie-dueli-wildcard-round-of-supernova-2027/",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -3894,15 +4126,15 @@
    "id": "pl-12",
    "country": "Poland",
    "artist": "Staszek z Gór & Sound'n'Grace",
-   "title": "This is my home",
+   "title": "Tu mój dom",
    "writers": "NOT FOUND",
    "announced": "19 Dec 2026 (Eurovoix song list)",
    "released": "NOT FOUND",
    "performed": "No",
    "outcome": "Finalist (revealed 20 Dec). Final in February. Polish title listed as Tu Mój Dom.",
    "stage": "Krajowe Preselekcje 2027 (20 acts, finalists announced 20 Dec)",
-   "source": "https://eurovoix.com/2026/12/19/poland-first-song-details-revealed-for-krajowe-preselekcje-2027/",
-   "verified": "2026-12-20",
+   "source": "https://eurovisionworld.com/national/poland/2027 ; https://eurovoix.com/2026/12/26/karolina-leszko-awarded-final-wildcard-for-krajowe-preselekcje-do-eurowizji-2027/ ; https://eurovoix.com/2026/12/19/poland-first-song-details-revealed-for-krajowe-preselekcje-2027/",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -4268,16 +4500,16 @@
   {
    "id": "se-01",
    "country": "Sweden",
-   "artist": "Watch Me",
-   "title": "Seven Nights",
+   "artist": "WATCHME",
+   "title": "7 Nights",
    "writers": "NOT FOUND",
    "announced": "1 Dec 2026 (line-up)",
    "released": "NOT FOUND",
    "performed": "Not yet",
    "outcome": "Pending",
    "stage": "Melodifestivalen 2027, heat 1 (6 Feb)",
-   "source": "https://www.svt.se/kultur/artisterna-som-tavlar-i-melodifestivalen-2027 ; https://eurovoix.com/2026/12/01/sweden-melodifestivalen-2027-participants-revealed/ ; https://www.tv4.se/artikel/6EjYQkk2RASUqTyO9qP38Y/haer-aer-alla-artister-och-bidrag-i-melodifestivalen",
-   "verified": "2026-12-18",
+   "source": "https://mellopedia.svt.se/index.php/Melodifestivalen_2027 ; https://www.svt.se/kultur/artisterna-som-tavlar-i-melodifestivalen-2027 ; https://eurovoix.com/2026/12/01/sweden-melodifestivalen-2027-participants-revealed/ ; https://www.tv4.se/artikel/6EjYQkk2RASUqTyO9qP38Y/haer-aer-alla-artister-och-bidrag-i-melodifestivalen",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -4314,15 +4546,15 @@
    "id": "se-04",
    "country": "Sweden",
    "artist": "Love Stenmarck",
-   "title": "Poor",
+   "title": "Pour",
    "writers": "NOT FOUND",
    "announced": "1 Dec 2026 (line-up)",
    "released": "NOT FOUND",
    "performed": "Not yet",
    "outcome": "Pending",
    "stage": "Melodifestivalen 2027, heat 1 (6 Feb)",
-   "source": "https://www.svt.se/kultur/artisterna-som-tavlar-i-melodifestivalen-2027 ; https://eurovoix.com/2026/12/01/sweden-melodifestivalen-2027-participants-revealed/ ; https://www.tv4.se/artikel/6EjYQkk2RASUqTyO9qP38Y/haer-aer-alla-artister-och-bidrag-i-melodifestivalen",
-   "verified": "2026-12-18",
+   "source": "https://eurovisionworld.com/national/sweden/melodifestivalen-2027 ; https://mellopedia.svt.se/index.php/Melodifestivalen_2027 ; https://www.svt.se/kultur/artisterna-som-tavlar-i-melodifestivalen-2027 ; https://eurovoix.com/2026/12/01/sweden-melodifestivalen-2027-participants-revealed/ ; https://www.tv4.se/artikel/6EjYQkk2RASUqTyO9qP38Y/haer-aer-alla-artister-och-bidrag-i-melodifestivalen",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -4714,6 +4946,126 @@
    "source": "https://www.svt.se/kultur/artisterna-som-tavlar-i-melodifestivalen-2027 ; https://eurovoix.com/2026/12/01/sweden-melodifestivalen-2027-participants-revealed/ ; https://www.tv4.se/artikel/6EjYQkk2RASUqTyO9qP38Y/haer-aer-alla-artister-och-bidrag-i-melodifestivalen",
    "verified": "2026-12-18",
    "tag": "CONFIRMED"
+  },
+  {
+   "id": "ua-01",
+   "country": "Ukraine",
+   "artist": "Epolets",
+   "title": "Idealy",
+   "writers": "NOT FOUND",
+   "announced": "3 Dec 2026",
+   "released": "NOT FOUND",
+   "performed": "Not yet",
+   "outcome": "Pending",
+   "stage": "Vidbir 2027 (final 12 Feb, result 14 Feb)",
+   "source": "https://eurovisionworld.com/national/ukraine/vidbir-2027 ; https://en.wikipedia.org/wiki/Ukraine_in_the_Eurovision_Song_Contest_2027",
+   "verified": "2026-12-28",
+   "tag": "CONFIRMED"
+  },
+  {
+   "id": "ua-02",
+   "country": "Ukraine",
+   "artist": "Folkulaka",
+   "title": "Sweet Summer Child",
+   "writers": "NOT FOUND",
+   "announced": "3 Dec 2026",
+   "released": "NOT FOUND",
+   "performed": "Not yet",
+   "outcome": "Pending",
+   "stage": "Vidbir 2027 (final 12 Feb, result 14 Feb)",
+   "source": "https://eurovisionworld.com/national/ukraine/vidbir-2027 ; https://en.wikipedia.org/wiki/Ukraine_in_the_Eurovision_Song_Contest_2027",
+   "verified": "2026-12-28",
+   "tag": "CONFIRMED"
+  },
+  {
+   "id": "ua-03",
+   "country": "Ukraine",
+   "artist": "Ganna",
+   "title": "Baba",
+   "writers": "Ganna Gryniva",
+   "announced": "3 Dec 2026",
+   "released": "NOT FOUND",
+   "performed": "Not yet",
+   "outcome": "Pending",
+   "stage": "Vidbir 2027 (final 12 Feb, result 14 Feb)",
+   "source": "https://eurovisionworld.com/national/ukraine/vidbir-2027 ; https://en.wikipedia.org/wiki/Ukraine_in_the_Eurovision_Song_Contest_2027",
+   "verified": "2026-12-28",
+   "tag": "CONFIRMED"
+  },
+  {
+   "id": "ua-04",
+   "country": "Ukraine",
+   "artist": "Kazhanna",
+   "title": "On and On",
+   "writers": "NOT FOUND",
+   "announced": "3 Dec 2026",
+   "released": "NOT FOUND",
+   "performed": "Not yet",
+   "outcome": "Pending",
+   "stage": "Vidbir 2027 (final 12 Feb, result 14 Feb)",
+   "source": "https://eurovisionworld.com/national/ukraine/vidbir-2027 ; https://en.wikipedia.org/wiki/Ukraine_in_the_Eurovision_Song_Contest_2027",
+   "verified": "2026-12-28",
+   "tag": "CONFIRMED"
+  },
+  {
+   "id": "ua-05",
+   "country": "Ukraine",
+   "artist": "Melos",
+   "title": "Vodoyu",
+   "writers": "Andrii Mogilko, Pavlo Tuzov, Sofia Meleshenko, Stanislav Zubenko, Taras Haidai",
+   "announced": "23 Dec 2026 (public vote)",
+   "released": "NOT FOUND",
+   "performed": "Not yet",
+   "outcome": "Pending",
+   "stage": "Vidbir 2027 (final 12 Feb, result 14 Feb)",
+   "source": "https://eurovisionworld.com/national/ukraine/vidbir-2027 ; https://en.wikipedia.org/wiki/Ukraine_in_the_Eurovision_Song_Contest_2027",
+   "verified": "2026-12-28",
+   "tag": "CONFIRMED"
+  },
+  {
+   "id": "ua-06",
+   "country": "Ukraine",
+   "artist": "Skylerr",
+   "title": "Nene",
+   "writers": "Dmytro Baskakov, Serhiy Ranov, Valeriia Kudriavets",
+   "announced": "3 Dec 2026",
+   "released": "NOT FOUND",
+   "performed": "Not yet",
+   "outcome": "Pending",
+   "stage": "Vidbir 2027 (final 12 Feb, result 14 Feb)",
+   "source": "https://eurovisionworld.com/national/ukraine/vidbir-2027 ; https://en.wikipedia.org/wiki/Ukraine_in_the_Eurovision_Song_Contest_2027",
+   "verified": "2026-12-28",
+   "tag": "CONFIRMED"
+  },
+  {
+   "id": "ua-07",
+   "country": "Ukraine",
+   "artist": "Stasya",
+   "title": "Kolyskova",
+   "writers": "NOT FOUND",
+   "announced": "3 Dec 2026",
+   "released": "NOT FOUND",
+   "performed": "Not yet",
+   "outcome": "Pending",
+   "stage": "Vidbir 2027 (final 12 Feb, result 14 Feb)",
+   "source": "https://eurovisionworld.com/national/ukraine/vidbir-2027 ; https://en.wikipedia.org/wiki/Ukraine_in_the_Eurovision_Song_Contest_2027",
+   "verified": "2026-12-28",
+   "tag": "CONFIRMED"
+  },
+  {
+   "id": "ua-08",
+   "country": "Ukraine",
+   "artist": "Vlad Darwin",
+   "title": "Compass Rose",
+   "writers": "Nazar Tumanik, Vlad Darwin",
+   "announced": "3 Dec 2026",
+   "released": "NOT FOUND",
+   "performed": "Not yet",
+   "outcome": "Pending",
+   "stage": "Vidbir 2027 (final 12 Feb, result 14 Feb)",
+   "source": "https://eurovisionworld.com/national/ukraine/vidbir-2027 ; https://en.wikipedia.org/wiki/Ukraine_in_the_Eurovision_Song_Contest_2027",
+   "verified": "2026-12-28",
+   "tag": "CONFIRMED"
   }
  ],
  "songmeta": [
@@ -4935,7 +5287,7 @@
   {
    "id": "al-214",
    "direct": "https://www.youtube.com/watch?v=Jr_8uuQo_6w",
-   "watch": "https://www.youtube.com/results?search_query=Josif+Gjipali+%26+Ardita+Meni+%C3%87far%C3%AB+jemi+pe+pa+dashuri",
+   "watch": "https://www.youtube.com/results?search_query=Josif+Gjipali+%26+Ardita+Meni+%C3%87far%C3%AB+jemi+ne+pa+dashuri",
    "nf_flag": "Unchecked",
    "esc_flag": "No"
   },
@@ -5671,6 +6023,54 @@
    "esc_flag": "No"
   },
   {
+   "id": "lu-01",
+   "watch": "https://www.youtube.com/results?search_query=Debbie+M+Luxembourg+Song+Contest",
+   "nf_flag": "Unchecked",
+   "esc_flag": "Unchecked"
+  },
+  {
+   "id": "lu-02",
+   "watch": "https://www.youtube.com/results?search_query=Hugo+One+Luxembourg+Song+Contest",
+   "nf_flag": "Unchecked",
+   "esc_flag": "Unchecked"
+  },
+  {
+   "id": "lu-03",
+   "watch": "https://www.youtube.com/results?search_query=Jaya+Luxembourg+Song+Contest",
+   "nf_flag": "Unchecked",
+   "esc_flag": "Unchecked"
+  },
+  {
+   "id": "lu-04",
+   "watch": "https://www.youtube.com/results?search_query=Kim+Luxembourg+Song+Contest",
+   "nf_flag": "Unchecked",
+   "esc_flag": "Unchecked"
+  },
+  {
+   "id": "lu-05",
+   "watch": "https://www.youtube.com/results?search_query=Layso+Roy+Luxembourg+Song+Contest",
+   "nf_flag": "Unchecked",
+   "esc_flag": "Unchecked"
+  },
+  {
+   "id": "lu-06",
+   "watch": "https://www.youtube.com/results?search_query=Maya+Maunet+Luxembourg+Song+Contest",
+   "nf_flag": "Unchecked",
+   "esc_flag": "Unchecked"
+  },
+  {
+   "id": "lu-07",
+   "watch": "https://www.youtube.com/results?search_query=Patricia+Ven%C3%A2ncio+Luxembourg+Song+Contest",
+   "nf_flag": "Unchecked",
+   "esc_flag": "Unchecked"
+  },
+  {
+   "id": "lu-08",
+   "watch": "https://www.youtube.com/results?search_query=Perrine+Thomas+Luxembourg+Song+Contest",
+   "nf_flag": "Unchecked",
+   "esc_flag": "Unchecked"
+  },
+  {
    "id": "lv-01",
    "direct": "https://www.youtube.com/watch?v=eVD4_pgmaDM",
    "apple": "https://music.apple.com/ie/album/raudi/6832729462?i=6832729463",
@@ -5803,6 +6203,54 @@
    "watch": "https://www.youtube.com/results?search_query=Y%C5%ABt+Somebody",
    "nf_flag": "No",
    "esc_flag": "No"
+  },
+  {
+   "id": "lv-17",
+   "watch": "https://www.youtube.com/results?search_query=Annija+Putni%C5%86a+Higher",
+   "nf_flag": "Unchecked",
+   "esc_flag": "Unchecked"
+  },
+  {
+   "id": "lv-18",
+   "watch": "https://www.youtube.com/results?search_query=Cherry+Makes+Waves+%26+Madara+Roots",
+   "nf_flag": "Unchecked",
+   "esc_flag": "Unchecked"
+  },
+  {
+   "id": "lv-19",
+   "watch": "https://www.youtube.com/results?search_query=Danny+Silver+Freak+Show",
+   "nf_flag": "Unchecked",
+   "esc_flag": "Unchecked"
+  },
+  {
+   "id": "lv-20",
+   "watch": "https://www.youtube.com/results?search_query=Medus+Ac%C4%ABm+tav%C4%93j%C4%81m",
+   "nf_flag": "Unchecked",
+   "esc_flag": "Unchecked"
+  },
+  {
+   "id": "lv-21",
+   "watch": "https://www.youtube.com/results?search_query=P%C4%97rle+Diva",
+   "nf_flag": "Unchecked",
+   "esc_flag": "Unchecked"
+  },
+  {
+   "id": "lv-22",
+   "watch": "https://www.youtube.com/results?search_query=Rick+Feds+%26+Anodyne+Lose+It+All",
+   "nf_flag": "Unchecked",
+   "esc_flag": "Unchecked"
+  },
+  {
+   "id": "lv-23",
+   "watch": "https://www.youtube.com/results?search_query=Signia+Overgrown",
+   "nf_flag": "Unchecked",
+   "esc_flag": "Unchecked"
+  },
+  {
+   "id": "lv-24",
+   "watch": "https://www.youtube.com/results?search_query=Whack%21+Night+Ride",
+   "nf_flag": "Unchecked",
+   "esc_flag": "Unchecked"
   },
   {
    "id": "md-01",
@@ -6050,7 +6498,7 @@
   {
    "id": "pl-12",
    "direct": "https://www.youtube.com/watch?v=4uiAGRnflBs",
-   "watch": "https://www.youtube.com/results?search_query=Staszek+z+G%C3%B3r+%26+Sound%27n%27Grace+This+is+my+home",
+   "watch": "https://www.youtube.com/results?search_query=Staszek+z+G%C3%B3r+%26+Sound%27n%27Grace+Tu+m%C3%B3j+dom",
    "nf_flag": "No",
    "esc_flag": "No"
   },
@@ -6211,7 +6659,7 @@
   },
   {
    "id": "se-01",
-   "watch": "https://www.youtube.com/results?search_query=Watch+Me+Seven+Nights",
+   "watch": "https://www.youtube.com/results?search_query=WATCHME+7+Nights",
    "nf_flag": "No",
    "esc_flag": "No"
   },
@@ -6231,7 +6679,7 @@
   },
   {
    "id": "se-04",
-   "watch": "https://www.youtube.com/results?search_query=Love+Stenmarck+Poor",
+   "watch": "https://www.youtube.com/results?search_query=Love+Stenmarck+Pour",
    "nf_flag": "No",
    "esc_flag": "No"
   },
@@ -6404,6 +6852,54 @@
    "nf_short": "2019|On My Own|2nd in the final",
    "nf_flag": "Yes",
    "esc_flag": "No"
+  },
+  {
+   "id": "ua-01",
+   "watch": "https://www.youtube.com/results?search_query=Epolets+Idealy",
+   "nf_flag": "Unchecked",
+   "esc_flag": "Unchecked"
+  },
+  {
+   "id": "ua-02",
+   "watch": "https://www.youtube.com/results?search_query=Folkulaka+Sweet+Summer+Child",
+   "nf_flag": "Unchecked",
+   "esc_flag": "Unchecked"
+  },
+  {
+   "id": "ua-03",
+   "watch": "https://www.youtube.com/results?search_query=Ganna+Baba",
+   "nf_flag": "Unchecked",
+   "esc_flag": "Unchecked"
+  },
+  {
+   "id": "ua-04",
+   "watch": "https://www.youtube.com/results?search_query=Kazhanna+On+and+On",
+   "nf_flag": "Unchecked",
+   "esc_flag": "Unchecked"
+  },
+  {
+   "id": "ua-05",
+   "watch": "https://www.youtube.com/results?search_query=Melos+Vodoyu",
+   "nf_flag": "Unchecked",
+   "esc_flag": "Unchecked"
+  },
+  {
+   "id": "ua-06",
+   "watch": "https://www.youtube.com/results?search_query=Skylerr+Nene",
+   "nf_flag": "Unchecked",
+   "esc_flag": "Unchecked"
+  },
+  {
+   "id": "ua-07",
+   "watch": "https://www.youtube.com/results?search_query=Stasya+Kolyskova",
+   "nf_flag": "Unchecked",
+   "esc_flag": "Unchecked"
+  },
+  {
+   "id": "ua-08",
+   "watch": "https://www.youtube.com/results?search_query=Vlad+Darwin+Compass+Rose",
+   "nf_flag": "Unchecked",
+   "esc_flag": "Unchecked"
   }
  ],
  "calendar": [
@@ -6524,7 +7020,7 @@
    "time_dublin": "18:00-18:30 (Yle lists 20:00-20:30, read as Finnish time)",
    "country": "Finland",
    "source": "https://yle.fi/a/74-20262527 ; https://www.eurovision.com/stories/umk-2027-news-tickets-songs-finland/",
-   "verified": "2026-12-17",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -6575,7 +7071,7 @@
    "time_dublin": "17:30 (18:30 CET)",
    "country": "Estonia",
    "source": "https://eurovisionworld.com/eurovision/calendar",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -6587,7 +7083,7 @@
    "time_dublin": "19:00 (20:00 CET)",
    "country": "Luxembourg",
    "source": "https://eurovoix.com/2026/09/01/the-eurovision-song-contest-2027-season-commences/ ; https://eurovisionworld.com/eurovision/calendar ; https://eurovisionworld.com/national/luxembourg/luxembourg-song-contest-2027",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -6637,7 +7133,7 @@
    "time_dublin": "19:00 (20:00 CET)",
    "country": "Latvia",
    "source": "https://eurovoix.com/2026/09/01/the-eurovision-song-contest-2027-season-commences/ ; https://eurovisionworld.com/national/latvia/supernova-2027 ; https://eurovisionworld.com/eurovision/calendar",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -6649,7 +7145,7 @@
    "time_dublin": "19:00",
    "country": "Sweden",
    "source": "https://www.svt.se/kultur/melodifestivalen-2027-artister-datum-och-final",
-   "verified": "2026-12-12",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -6674,7 +7170,7 @@
    "time_dublin": "19:00",
    "country": "Sweden",
    "source": "https://www.svt.se/kultur/melodifestivalen-2027-artister-datum-och-final",
-   "verified": "2026-12-12",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -6686,7 +7182,7 @@
    "time_dublin": "19:00",
    "country": "Denmark",
    "source": "https://eurovisionworld.com/national/denmark/melodi-grand-prix-2027 ; https://eurovoix.com/2026/03/06/denmark-kolding-host-dansk-melodi-grand-prix-2027-february-13/",
-   "verified": "2026-12-17",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -6712,7 +7208,7 @@
    "time_dublin": "19:00",
    "country": "Sweden",
    "source": "https://www.svt.se/kultur/melodifestivalen-2027-artister-datum-och-final",
-   "verified": "2026-12-12",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -6724,7 +7220,7 @@
    "time_dublin": "19:00 (Yle lists 21:00, read as Finnish time)",
    "country": "Finland",
    "source": "https://yle.fi/a/74-20262527 ; https://www.eurovision.com/stories/umk-2027-news-tickets-songs-finland/",
-   "verified": "2026-12-17",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -6736,7 +7232,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Lithuania",
    "source": "https://www.eurovision.com/stories/lithuanias-burgas-2027-hopefuls-announced/",
-   "verified": "2026-12-17",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -6748,7 +7244,7 @@
    "time_dublin": "19:00",
    "country": "Sweden",
    "source": "https://www.svt.se/kultur/melodifestivalen-2027-artister-datum-och-final",
-   "verified": "2026-12-12",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -6760,7 +7256,7 @@
    "time_dublin": "19:00",
    "country": "Sweden",
    "source": "https://www.svt.se/kultur/melodifestivalen-2027-artister-datum-och-final",
-   "verified": "2026-12-12",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -6772,7 +7268,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Portugal",
    "source": "https://www.eurovision.com/stories/16-acts-confirmed-for-portuguese-pre-selection/",
-   "verified": "2026-12-17",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -6784,7 +7280,7 @@
    "time_dublin": "19:00",
    "country": "Sweden",
    "source": "https://www.svt.se/kultur/melodifestivalen-2027-artister-datum-och-final",
-   "verified": "2026-12-12",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -6833,7 +7329,7 @@
    "time_dublin": "20:00 (21:00 CEST)",
    "country": "Contest",
    "source": "https://eurovisionworld.com/eurovision/2027/event ; https://esctoday.com/209489/eurovision-2027-the-provisional-timeline-burgas-here-we-come/",
-   "verified": "2026-12-17",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -6845,7 +7341,7 @@
    "time_dublin": "20:00 (21:00 CEST)",
    "country": "Contest",
    "source": "https://eurovisionworld.com/eurovision/2027/event ; https://esctoday.com/209489/eurovision-2027-the-provisional-timeline-burgas-here-we-come/",
-   "verified": "2026-12-17",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -6857,7 +7353,7 @@
    "time_dublin": "20:00 (21:00 CEST)",
    "country": "Contest",
    "source": "https://eurovisionworld.com/eurovision/2027/event ; https://esctoday.com/209489/eurovision-2027-the-provisional-timeline-burgas-here-we-come/",
-   "verified": "2026-12-17",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -6929,7 +7425,7 @@
    "time_dublin": "17:00 (18:00 CET)",
    "country": "Moldova",
    "source": "https://eurovoix.com/2026/12/19/moldova-finalists-of-selectia-nationala-2027-announced/ ; https://esctoday.com/210085/moldova-41-acts-submit-43-entries-for-eurovision-2027-national-selection/ ; https://eurovisionworld.com/national/moldova/selectia-nationala-2027",
-   "verified": "2026-12-24",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -6941,7 +7437,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Malta",
    "source": "https://tvmnews.mt/en/news/mesc-2027-rules-published-final-to-take-place-on-30-january/ ; https://www.eurovision.com/calendar/ ; https://eurovisionworld.com/national/malta/mesc-2027",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -6953,7 +7449,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Malta",
    "source": "https://tvmnews.mt/en/news/mesc-2027-rules-published-final-to-take-place-on-30-january/ ; https://www.eurovision.com/calendar/ ; https://eurovisionworld.com/national/malta/mesc-2027",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -6965,7 +7461,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Norway",
    "source": "https://esctoday.com/209533/norway-nrk-announces-hosts-date-and-venue-for-melodi-grand-prix-2027/ ; https://eurovisionworld.com/eurovision/calendar",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -6977,7 +7473,7 @@
    "time_dublin": "18:45 (19:45 CET)",
    "country": "Norway",
    "source": "https://esctoday.com/209533/norway-nrk-announces-hosts-date-and-venue-for-melodi-grand-prix-2027/ ; https://eurovoix.com/2026/11/30/norway-melodi-grand-prix-2027-february-13/ ; https://escxtra.com/2026/11/30/mgp-2027-to-take-place-on-february-13/ ; https://eurovisionworld.com/eurovision/calendar ; https://eurovisionworld.com/national/norway/melodi-grand-prix-2027",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7025,7 +7521,7 @@
    "time_dublin": "NOT FOUND",
    "country": "San Marino",
    "source": "https://escxtra.com/2026/08/04/san-marino-song-contest-2027-to-take-place-march-6/ ; https://thateurovisionsite.com/2026/08/04/smrtv-open-submissions-for-2027-song-contest/ ; https://eurovisionworld.com/eurovision/calendar ; https://eurovisionworld.com/national/san-marino/san-marino-song-contest-2027",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7075,7 +7571,7 @@
    "time_dublin": "19:15 (20:15 CET)",
    "country": "Germany",
    "source": "https://eurovoix.com/2026/12/21/germany-selects-for-eurovision-2027-on-february-27/ ; https://escxtra.com/2026/08/04/das-deutsche-finale-2027-to-be-held-in-february/ ; https://eurovisionworld.com/eurovision/calendar",
-   "verified": "2026-12-24",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7087,7 +7583,7 @@
    "time_dublin": "09:00-09:35",
    "country": "EBU",
    "source": "https://www.eurovisionservices.com/events/culture-and-entertainment/culture-entertainment/59839/details ; https://eurovoix.com/2026/12/22/eurovision-2027-semi-final-allocation-draw-to-be-held-on-january-17/ ; https://esctoday.com/209489/eurovision-2027-the-provisional-timeline-burgas-here-we-come/",
-   "verified": "2026-12-24",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7124,7 +7620,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Cyprus",
    "source": "https://eurovoix.com/2026/11/27/cyprus-eurovision-2027-national-final-february-6/ ; https://eurovoix.com/2026/12/18/cyprus-341-songs-received-for-eurovision-2027/",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7257,7 +7753,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Italy",
    "source": "https://escxtra.com/2026/10/07/rai-confirms-format-and-rules-for-sanremo-2027/ ; https://thateurovisionsite.com/2026/09/21/sanremo-2027-rulebook-official/ ; https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/ ; https://eurovisionworld.com/eurovision/calendar",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7269,7 +7765,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Italy",
    "source": "https://escxtra.com/2026/10/07/rai-confirms-format-and-rules-for-sanremo-2027/ ; https://thateurovisionsite.com/2026/09/21/sanremo-2027-rulebook-official/ ; https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/ ; https://eurovisionworld.com/eurovision/calendar",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7281,7 +7777,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Italy",
    "source": "https://escxtra.com/2026/10/07/rai-confirms-format-and-rules-for-sanremo-2027/ ; https://thateurovisionsite.com/2026/09/21/sanremo-2027-rulebook-official/ ; https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/ ; https://eurovisionworld.com/eurovision/calendar",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7293,7 +7789,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Italy",
    "source": "https://escxtra.com/2026/10/07/rai-confirms-format-and-rules-for-sanremo-2027/ ; https://thateurovisionsite.com/2026/09/21/sanremo-2027-rulebook-official/ ; https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/ ; https://eurovisionworld.com/eurovision/calendar",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7305,7 +7801,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Italy",
    "source": "https://escxtra.com/2026/10/07/rai-confirms-format-and-rules-for-sanremo-2027/ ; https://thateurovisionsite.com/2026/09/21/sanremo-2027-rulebook-official/ ; https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/ ; https://eurovisionworld.com/eurovision/calendar",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7317,7 +7813,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Greece",
    "source": "https://eurovoix.com/2026/10/29/greece-sing-for-greece-2027-on-february-13/",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7329,7 +7825,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Greece",
    "source": "https://eurovoix.com/2026/10/29/greece-sing-for-greece-2027-on-february-13/",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7341,7 +7837,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Greece",
    "source": "https://eurovoix.com/2026/10/29/greece-sing-for-greece-2027-on-february-13/",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7401,7 +7897,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Malta",
    "source": "https://eurovoix.com/calendar/ ; https://eurovisionworld.com/eurovision/calendar",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7413,7 +7909,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Luxembourg",
    "source": "https://eurovoix.com/calendar/ ; https://eurovisionworld.com/eurovision/calendar",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7471,10 +7967,10 @@
    "date": "2027-01-10",
    "date_label": "Sun 10 Jan",
    "event": "Greece: Sing for Greece artists and songs announced",
-   "time_dublin": "NOT FOUND",
+   "time_dublin": "19:00 (20:00 CET)",
    "country": "Greece",
    "source": "https://eurovisionworld.com/eurovision/calendar",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7486,7 +7982,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Denmark",
    "source": "https://eurovisionworld.com/eurovision/calendar",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7498,7 +7994,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Poland",
    "source": "https://eurovisionworld.com/eurovision/calendar ; https://eurovoix.com/2026/12/20/poland-krajowe-preselekcje-do-eurowizji-2027-finalists-revealed/",
-   "verified": "2026-12-20",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7558,7 +8054,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Germany",
    "source": "https://eurovoix.com/2026/12/21/germany-selects-for-eurovision-2027-on-february-27/",
-   "verified": "2026-12-21",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7582,7 +8078,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Romania",
    "source": "https://eurovoix.com/2026/12/21/romania-selects-for-eurovision-2027-on-march-5/",
-   "verified": "2026-12-22",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7594,7 +8090,7 @@
    "time_dublin": "17:00 (18:00 CET)",
    "country": "Romania",
    "source": "https://eurovoix.com/2026/12/21/romania-selects-for-eurovision-2027-on-march-5/ ; https://eurovisionworld.com/eurovision/calendar",
-   "verified": "2026-12-24",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7606,7 +8102,7 @@
    "time_dublin": "17:00 (18:00 CET)",
    "country": "Romania",
    "source": "https://eurovoix.com/2026/12/21/romania-selects-for-eurovision-2027-on-march-5/ ; https://eurovisionworld.com/eurovision/calendar",
-   "verified": "2026-12-24",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7618,7 +8114,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Ukraine",
    "source": "https://eurovoix.com/2026/12/21/ukraine-vidbir-2027-to-be-held-on-february-12-and-14/ ; https://escxtra.com/2026/12/21/suspilne-confirms-vidbir-2027-will-take-place-on-february-12/",
-   "verified": "2026-12-22",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7630,7 +8126,19 @@
    "time_dublin": "NOT FOUND",
    "country": "Ukraine",
    "source": "https://eurovoix.com/2026/12/21/ukraine-vidbir-2027-to-be-held-on-february-12-and-14/ ; https://escxtra.com/2026/12/21/suspilne-confirms-vidbir-2027-will-take-place-on-february-12/",
-   "verified": "2026-12-22",
+   "verified": "2026-12-28",
+   "exact": "Yes",
+   "tag": "CONFIRMED"
+  },
+  {
+   "id": "k102",
+   "date": "2027-01-21",
+   "date_label": "Thu 21 Jan",
+   "event": "Ukraine: Vidbir songs released",
+   "time_dublin": "NOT FOUND",
+   "country": "Ukraine",
+   "source": "https://eurovisionworld.com/national/ukraine/vidbir-2027 ; https://eurovisionworld.com/eurovision/calendar",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   }
@@ -7674,10 +8182,10 @@
    "market": "Melodifestivalen 2027 winner, bookmaker odds via Eurovisionworld",
    "country": "Sweden (Melodifestivalen)",
    "kind": "chance_pct",
-   "as_of": "2026-12-24, read live in the built-in browser",
+   "as_of": "2026-12-28, read live in the built-in browser",
    "source": "https://eurovisionworld.com/odds/melodifestivalen",
-   "note": "Previous: 8 on 2026-12-18",
-   "value": 9,
+   "note": "Previous: 9 on 2026-12-24",
+   "value": 8,
    "tag": "RUMOUR"
   },
   {
@@ -7696,10 +8204,10 @@
    "market": "Melodifestivalen 2027 winner, bookmaker odds via Eurovisionworld",
    "country": "Sweden (Melodifestivalen)",
    "kind": "chance_pct",
-   "as_of": "2026-12-18, read live in the built-in browser",
+   "as_of": "2026-12-28, read live in the built-in browser",
    "source": "https://eurovisionworld.com/odds/melodifestivalen",
-   "note": "Rank 2 of 30. Dotter - So Who Am I. Decimal odds: Bet365 6.5, Betsson 7.5, Coolbet 6.1, Unibet 7.5, Svenska Spel 7.5. Winning chance shown by the site: 10%.",
-   "value": 10,
+   "note": "Previous: 10 on 2026-12-18",
+   "value": 9,
    "tag": "RUMOUR"
   },
   {
@@ -7828,10 +8336,10 @@
    "market": "Melodifestivalen 2027 winner, bookmaker odds via Eurovisionworld",
    "country": "Sweden (Melodifestivalen)",
    "kind": "chance_pct",
-   "as_of": "2026-12-18, read live in the built-in browser",
+   "as_of": "2026-12-28, read live in the built-in browser",
    "source": "https://eurovisionworld.com/odds/melodifestivalen",
-   "note": "Rank 3 of 30. Little Sis Nora - Bibimbap. Decimal odds: Bet365 8, Betsson 8, Coolbet 7, Unibet 8, Svenska Spel 8. Winning chance shown by the site: 9%.",
-   "value": 9,
+   "note": "Previous: 9 on 2026-12-18",
+   "value": 10,
    "tag": "RUMOUR"
   },
   {
@@ -8004,10 +8512,10 @@
    "market": "Sanremo 2027 winner, bookmaker odds via Eurovisionworld",
    "country": "Italy (Sanremo)",
    "kind": "chance_pct",
-   "as_of": "2026-12-18, read live in the built-in browser",
+   "as_of": "2026-12-28, read live in the built-in browser",
    "source": "https://eurovisionworld.com/odds/sanremo",
-   "note": "Rank 3 of 25. Annalisa - Anna, ti sei fatta male. Decimal odds: Bwin 7.5, Bet365 6. Winning chance shown by the site: 10%.",
-   "value": 10,
+   "note": "Previous: 10 on 2026-12-18",
+   "value": 11,
    "tag": "RUMOUR"
   },
   {
@@ -8026,10 +8534,10 @@
    "market": "Sanremo 2027 winner, bookmaker odds via Eurovisionworld",
    "country": "Italy (Sanremo)",
    "kind": "chance_pct",
-   "as_of": "2026-12-18, read live in the built-in browser",
+   "as_of": "2026-12-28, read live in the built-in browser",
    "source": "https://eurovisionworld.com/odds/sanremo",
-   "note": "Rank 12 of 25. Centomilacarie - Felici con poco. Decimal odds: Bwin 34, Bet365 21. Winning chance shown by the site: 3%.",
-   "value": 3,
+   "note": "Previous: 3 on 2026-12-18",
+   "value": 2,
    "tag": "RUMOUR"
   },
   {
@@ -8059,10 +8567,10 @@
    "market": "Sanremo 2027 winner, bookmaker odds via Eurovisionworld",
    "country": "Italy (Sanremo)",
    "kind": "chance_pct",
-   "as_of": "2026-12-18, read live in the built-in browser",
+   "as_of": "2026-12-28, read live in the built-in browser",
    "source": "https://eurovisionworld.com/odds/sanremo",
-   "note": "Rank 17 of 25. Emma Nolde - Faremo più paura di loro. Decimal odds: Bwin 51, Bet365 41. Winning chance shown by the site: 2%.",
-   "value": 2,
+   "note": "Previous: 2 on 2026-12-18",
+   "value": 1,
    "tag": "RUMOUR"
   },
   {
@@ -8070,10 +8578,10 @@
    "market": "Sanremo 2027 winner, bookmaker odds via Eurovisionworld",
    "country": "Italy (Sanremo)",
    "kind": "chance_pct",
-   "as_of": "2026-12-18, read live in the built-in browser",
+   "as_of": "2026-12-28, read live in the built-in browser",
    "source": "https://eurovisionworld.com/odds/sanremo",
-   "note": "Rank 17 of 25. FreshMula - Grazie al cielo. Decimal odds: Bwin 51, Bet365 41. Winning chance shown by the site: 2%.",
-   "value": 2,
+   "note": "Previous: 2 on 2026-12-18",
+   "value": 1,
    "tag": "RUMOUR"
   },
   {
@@ -8103,10 +8611,10 @@
    "market": "Sanremo 2027 winner, bookmaker odds via Eurovisionworld",
    "country": "Italy (Sanremo)",
    "kind": "chance_pct",
-   "as_of": "2026-12-18, read live in the built-in browser",
+   "as_of": "2026-12-28, read live in the built-in browser",
    "source": "https://eurovisionworld.com/odds/sanremo",
-   "note": "Rank 14 of 25. Jalisse - Dai e dai. Decimal odds: Bwin 34, Bet365 26. Winning chance shown by the site: 2%.",
-   "value": 2,
+   "note": "Previous: 2 on 2026-12-18",
+   "value": 3,
    "tag": "RUMOUR"
   },
   {
@@ -8169,10 +8677,10 @@
    "market": "Sanremo 2027 winner, bookmaker odds via Eurovisionworld",
    "country": "Italy (Sanremo)",
    "kind": "chance_pct",
-   "as_of": "2026-12-18, read live in the built-in browser",
+   "as_of": "2026-12-28, read live in the built-in browser",
    "source": "https://eurovisionworld.com/odds/sanremo",
-   "note": "Rank 4 of 25. Salmo - Non volevo. Decimal odds: Bwin 7.5, Bet365 9. Winning chance shown by the site: 8%.",
-   "value": 8,
+   "note": "Previous: 8 on 2026-12-18",
+   "value": 7,
    "tag": "RUMOUR"
   },
   {
@@ -8576,10 +9084,10 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Albania",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
-   "note": "Early market percentages. whatodds.io listed no bookmaker winner odds yet. The 36 values sum to about 100%.",
-   "value": 1.7,
+   "note": "Previous: 1.7 on 2026-12-24",
+   "value": 2.4,
    "tag": "RUMOUR"
   },
   {
@@ -8587,10 +9095,10 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Armenia",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
-   "note": "Previous: 2.7 (read 2026-12-17)",
-   "value": 2.4,
+   "note": "Previous: 2.4 on 2026-12-24",
+   "value": 2.5,
    "tag": "RUMOUR"
   },
   {
@@ -8598,10 +9106,10 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Australia",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
-   "note": "Previous: 3.3 (read 2026-12-18)",
-   "value": 2.7,
+   "note": "Previous: 2.7 on 2026-12-24",
+   "value": 2.6,
    "tag": "RUMOUR"
   },
   {
@@ -8609,7 +9117,7 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Austria",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
    "note": "Previous: 1.7 (read 2026-12-17)",
    "value": 1.8,
@@ -8620,10 +9128,10 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Azerbaijan",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
-   "note": "Previous: 1.2 (read 2026-12-17)",
-   "value": 1.3,
+   "note": "Previous: 1.3 on 2026-12-24",
+   "value": 1.2,
    "tag": "RUMOUR"
   },
   {
@@ -8631,7 +9139,7 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Belgium",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
    "note": "Early market percentages. whatodds.io listed no bookmaker winner odds yet. The 36 values sum to about 100%. Previous: 1.4 on 2026-12-17.",
    "value": 1.5,
@@ -8642,7 +9150,7 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Bulgaria",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
    "note": "Previous: 2.7 (read 2026-12-18)",
    "value": 2.4,
@@ -8653,10 +9161,10 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Canada",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
-   "note": "Previous: 3.5 (read 2026-12-18)",
-   "value": 4.4,
+   "note": "Previous: 4.4 on 2026-12-24",
+   "value": 4.5,
    "tag": "RUMOUR"
   },
   {
@@ -8664,10 +9172,10 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Croatia",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
-   "note": "Previous: 1.2 (read 2026-12-18)",
-   "value": 1.9,
+   "note": "Previous: 1.9 on 2026-12-24",
+   "value": 2,
    "tag": "RUMOUR"
   },
   {
@@ -8675,7 +9183,7 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Cyprus",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
    "note": "Early market percentages. whatodds.io listed no bookmaker winner odds yet. The 36 values sum to about 100%. Previous: 2.4 on 2026-12-17.",
    "value": 2.2,
@@ -8686,7 +9194,7 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Denmark",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
    "note": "Previous: 3.5 (read 2026-12-18)",
    "value": 2.9,
@@ -8697,7 +9205,7 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Estonia",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
    "note": "Previous: 2.8 (read 2026-12-17)",
    "value": 3.1,
@@ -8708,10 +9216,10 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Finland",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
-   "note": "Previous: 3.2 (read 2026-12-18)",
-   "value": 3.7,
+   "note": "Previous: 3.7 on 2026-12-24",
+   "value": 3.8,
    "tag": "RUMOUR"
   },
   {
@@ -8719,10 +9227,10 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "France",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
-   "note": "Previous: 4.1 (read 2026-12-18)",
-   "value": 3.7,
+   "note": "Previous: 3.7 on 2026-12-24",
+   "value": 3.8,
    "tag": "RUMOUR"
   },
   {
@@ -8730,10 +9238,10 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Georgia",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
-   "note": "Previous: 2.5 (read 2026-12-17)",
-   "value": 2.3,
+   "note": "Previous: 2.3 on 2026-12-24",
+   "value": 2,
    "tag": "RUMOUR"
   },
   {
@@ -8741,10 +9249,10 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Germany",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
-   "note": "Previous: 3.4 (read 2026-12-18)",
-   "value": 3.5,
+   "note": "Previous: 3.5 on 2026-12-24",
+   "value": 3.9,
    "tag": "RUMOUR"
   },
   {
@@ -8752,10 +9260,10 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Greece",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
-   "note": "Previous: 2.7 (read 2026-12-17)",
-   "value": 2.9,
+   "note": "Previous: 2.9 on 2026-12-24",
+   "value": 3,
    "tag": "RUMOUR"
   },
   {
@@ -8763,10 +9271,10 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Israel",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
-   "note": "Previous: 6.6 (read 2026-12-18)",
-   "value": 6.8,
+   "note": "Previous: 6.8 on 2026-12-24",
+   "value": 6.5,
    "tag": "RUMOUR"
   },
   {
@@ -8774,10 +9282,10 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Italy",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
-   "note": "Previous: 6.9 (read 2026-12-17)",
-   "value": 7.5,
+   "note": "Previous: 7.5 on 2026-12-24",
+   "value": 7.6,
    "tag": "RUMOUR"
   },
   {
@@ -8785,10 +9293,10 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Latvia",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
-   "note": "Previous: 2.2 (read 2026-12-18)",
-   "value": 2.4,
+   "note": "Previous: 2.4 on 2026-12-24",
+   "value": 2.2,
    "tag": "RUMOUR"
   },
   {
@@ -8796,10 +9304,10 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Lithuania",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
-   "note": "Previous: 2.1 (read 2026-12-18)",
-   "value": 1.9,
+   "note": "Previous: 1.9 on 2026-12-24",
+   "value": 1.6,
    "tag": "RUMOUR"
   },
   {
@@ -8807,10 +9315,10 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Luxembourg",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
-   "note": "Early market percentages. whatodds.io listed no bookmaker winner odds yet. The 36 values sum to about 100%.",
-   "value": 2,
+   "note": "Previous: 2 on 2026-12-24",
+   "value": 1.6,
    "tag": "RUMOUR"
   },
   {
@@ -8818,7 +9326,7 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Malta",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
    "note": "Previous: 2.1 (read 2026-12-18)",
    "value": 2.2,
@@ -8829,10 +9337,10 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Moldova",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
-   "note": "Previous: 3 (read 2026-12-18)",
-   "value": 3.2,
+   "note": "Previous: 3.2 on 2026-12-24",
+   "value": 3.1,
    "tag": "RUMOUR"
   },
   {
@@ -8840,10 +9348,10 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Montenegro",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
-   "note": "Previous: 1.7 (read 2026-12-17)",
-   "value": 1.6,
+   "note": "Previous: 1.6 on 2026-12-24",
+   "value": 1.2,
    "tag": "RUMOUR"
   },
   {
@@ -8851,7 +9359,7 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "North Macedonia",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
    "note": "Previous: 2.9 (read 2026-12-17)",
    "value": 2.3,
@@ -8862,7 +9370,7 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Norway",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
    "note": "Previous: 3.3 (read 2026-12-18)",
    "value": 2.5,
@@ -8873,10 +9381,10 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Poland",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
-   "note": "Previous: 2.1 (read 2026-12-18)",
-   "value": 2.3,
+   "note": "Previous: 2.3 on 2026-12-24",
+   "value": 2,
    "tag": "RUMOUR"
   },
   {
@@ -8884,7 +9392,7 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Portugal",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
    "note": "Previous: 1.4 (read 2026-12-18)",
    "value": 1.7,
@@ -8895,10 +9403,10 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Romania",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
-   "note": "Previous: 2.3 (read 2026-12-17)",
-   "value": 2.4,
+   "note": "Previous: 2.4 on 2026-12-24",
+   "value": 2.5,
    "tag": "RUMOUR"
   },
   {
@@ -8906,10 +9414,10 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "San Marino",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
-   "note": "Previous: 2.1 (read 2026-12-18)",
-   "value": 1.7,
+   "note": "Previous: 1.7 on 2026-12-24",
+   "value": 1.8,
    "tag": "RUMOUR"
   },
   {
@@ -8917,7 +9425,7 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Serbia",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
    "note": "Previous: 1 (read 2026-12-18)",
    "value": 1.3,
@@ -8928,10 +9436,10 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Sweden",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
-   "note": "Early market percentages. whatodds.io listed no bookmaker winner odds yet. The 36 values sum to about 100%.",
-   "value": 4.7,
+   "note": "Previous: 4.7 on 2026-12-24",
+   "value": 4.8,
    "tag": "RUMOUR"
   },
   {
@@ -8939,10 +9447,10 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Switzerland",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
-   "note": "Previous: 2.8 (read 2026-12-17)",
-   "value": 2.7,
+   "note": "Previous: 2.7 on 2026-12-24",
+   "value": 2.5,
    "tag": "RUMOUR"
   },
   {
@@ -8950,10 +9458,10 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "Ukraine",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
-   "note": "Previous: 3.8 (read 2026-12-18)",
-   "value": 3.4,
+   "note": "Previous: 3.4 on 2026-12-24",
+   "value": 3.8,
    "tag": "RUMOUR"
   },
   {
@@ -8961,7 +9469,7 @@
    "market": "Polymarket chance via whatodds.io",
    "country": "United Kingdom",
    "kind": "chance_pct",
-   "as_of": "Table undated, read live in the built-in browser 2026-12-24",
+   "as_of": "Table undated, read live in the built-in browser 2026-12-28",
    "source": "https://whatodds.io/eurovision",
    "note": "Previous: 3.1 (read 2026-12-17)",
    "value": 3,
