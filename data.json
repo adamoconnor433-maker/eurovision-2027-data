@@ -399,7 +399,7 @@
    "id": "montenegro",
    "country": "Montenegro",
    "method": "Internal selection by RTCG, no televised final. Public call for songs, then a committee decides.",
-   "status": "The call for songs was due to open on 28 Dec and lasts 20 days. Act not named yet.",
+   "status": "The call for songs opens on 28 Dec and runs for 20 days. Act not named yet.",
    "broadcaster": "RTCG",
    "method_confirmed": "Yes",
    "source": "https://eurovoix.com/2026/12/28/today-montenegro-launches-its-eurovision-2027-search/ ; https://eurovoix.com/2026/12/24/montenegro-rules-for-eurovision-2027-internal-selection-revealed/ ; https://eurovoix.com/2026/12/11/montenegro-montesong-2027-no-longer-taking-place-eurovision-2027-participation-in-doubt/",
@@ -500,7 +500,7 @@
    "status": "Semi-finals 3–4 Mar, final Sat 6 Mar. Participants not named yet.",
    "broadcaster": "SMRTV",
    "method_confirmed": "Yes",
-   "source": "https://eurovisionworld.com/national/san-marino/2027 ; https://escxtra.com/2026/08/04/san-marino-song-contest-2027-to-take-place-march-6/ ; https://thateurovisionsite.com/2026/08/04/smrtv-open-submissions-for-2027-song-contest/ ; https://thateurovisionsite.com/2026/11/21/san-marino-song-contest-2027-500-applications/",
+   "source": "https://eurovoix.com/2026/12/21/san-marino-over-800-submissions-from-51-countries-to-date-for-the-san-marino-song-contest-2027/ ; https://escxtra.com/2026/08/04/san-marino-song-contest-2027-to-take-place-march-6/ ; https://thateurovisionsite.com/2026/08/04/smrtv-open-submissions-for-2027-song-contest/ ; https://eurovisionworld.com/national/san-marino/2027",
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
@@ -574,7 +574,7 @@
    "grp": "EBU list",
    "artist_confirmed": "No",
    "selection_done": "No",
-   "verified": "2026-12-21",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -2846,12 +2846,12 @@
    "title": "Let Me Rise",
    "writers": "NOT FOUND",
    "announced": "5 Dec 2026 (Eurovoix); eurovision.com page undated",
-   "released": "NOT FOUND",
+   "released": "Out by 27 Dec 2026",
    "performed": "Not yet",
    "outcome": "Pending",
    "stage": "Eurovizija.LT 2027 (final 20 Feb)",
-   "source": "https://www.eurovision.com/stories/lithuanias-burgas-2027-hopefuls-announced/",
-   "verified": "2026-12-17",
+   "source": "https://eurovoix.com/2026/12/27/lithuania-greta-svedkauske-releases-her-eurovizija-lt-2027-song/ ; https://www.eurovision.com/stories/lithuanias-burgas-2027-hopefuls-announced/",
+   "verified": "2026-12-28",
    "tag": "CONFIRMED"
   },
   {
@@ -7522,7 +7522,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Serbia",
    "source": "https://www.eurovision.com/stories/all-stars-national-final-planned-in-serbia/ ; https://eurovoix.com/2026/12/11/serbia-all-star-edition-confirmed-for-pesma-za-evroviziju-2027/ ; https://thateurovisionsite.com/2026/12/12/rts-confirms-all-star-edition-pesma-za-evroviziju-2027/",
-   "verified": "2026-12-24",
+   "verified": "2026-12-28",
    "exact": "No",
    "tag": "CONFIRMED"
   },
@@ -7533,8 +7533,8 @@
    "event": "San Marino: San Marino Song Contest semi-final 1, Teatro Nuovo, Dogana",
    "time_dublin": "NOT FOUND",
    "country": "San Marino",
-   "source": "https://www.eurovision.com/calendar/ ; https://www.eurovision.com/stories/san-marinos-selection-plans-for-burgas-2027-announced/ ; https://escxtra.com/2026/08/04/san-marino-song-contest-2027-to-take-place-march-6/ ; https://thateurovisionsite.com/2026/08/04/smrtv-open-submissions-for-2027-song-contest/",
-   "verified": "2026-12-24",
+   "source": "https://eurovoix.com/2026/12/21/san-marino-over-800-submissions-from-51-countries-to-date-for-the-san-marino-song-contest-2027/ ; https://escxtra.com/2026/08/04/san-marino-song-contest-2027-to-take-place-march-6/ ; https://thateurovisionsite.com/2026/08/04/smrtv-open-submissions-for-2027-song-contest/ ; https://www.eurovision.com/calendar/",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7545,8 +7545,8 @@
    "event": "San Marino: San Marino Song Contest semi-final 2, Teatro Nuovo, Dogana",
    "time_dublin": "NOT FOUND",
    "country": "San Marino",
-   "source": "https://www.eurovision.com/calendar/ ; https://escxtra.com/2026/08/04/san-marino-song-contest-2027-to-take-place-march-6/ ; https://thateurovisionsite.com/2026/08/04/smrtv-open-submissions-for-2027-song-contest/",
-   "verified": "2026-12-24",
+   "source": "https://eurovoix.com/2026/12/21/san-marino-over-800-submissions-from-51-countries-to-date-for-the-san-marino-song-contest-2027/ ; https://escxtra.com/2026/08/04/san-marino-song-contest-2027-to-take-place-march-6/ ; https://thateurovisionsite.com/2026/08/04/smrtv-open-submissions-for-2027-song-contest/ ; https://www.eurovision.com/calendar/",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7557,7 +7557,7 @@
    "event": "San Marino: San Marino Song Contest final, Teatro Nuovo, Dogana",
    "time_dublin": "NOT FOUND",
    "country": "San Marino",
-   "source": "https://escxtra.com/2026/08/04/san-marino-song-contest-2027-to-take-place-march-6/ ; https://thateurovisionsite.com/2026/08/04/smrtv-open-submissions-for-2027-song-contest/ ; https://eurovisionworld.com/eurovision/calendar ; https://eurovisionworld.com/national/san-marino/san-marino-song-contest-2027",
+   "source": "https://eurovoix.com/2026/12/21/san-marino-over-800-submissions-from-51-countries-to-date-for-the-san-marino-song-contest-2027/ ; https://escxtra.com/2026/08/04/san-marino-song-contest-2027-to-take-place-march-6/ ; https://thateurovisionsite.com/2026/08/04/smrtv-open-submissions-for-2027-song-contest/ ; https://eurovisionworld.com/eurovision/calendar",
    "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
@@ -7570,7 +7570,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Ukraine",
    "source": "https://eurovoix.com/2026/12/17/ukraine-vidbir-2027-wildcard-voting-opens/ ; https://eurovoix.com/2026/11/29/%F0%9F%87%BA%F0%9F%87%A6-ukraine-suspilne-launches-investigation-after-longlist-auditions-leaked/",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7596,7 +7596,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Contest",
    "source": "https://eurovoix.com/2026/12/17/eurovision-2027-united-by-music-grand-opening-to-take-place-on-17-january/",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7632,7 +7632,7 @@
    "time_dublin": "NOT FOUND",
    "country": "EBU / BNT",
    "source": "https://esctoday.com/209489/eurovision-2027-the-provisional-timeline-burgas-here-we-come/ ; https://www.novinite.com/view_news.php?id=241337",
-   "verified": "2026-12-17",
+   "verified": "2026-12-28",
    "exact": "No",
    "tag": "REPORTED"
   },
@@ -7682,7 +7682,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Contest",
    "source": "https://esctoday.com/209489/eurovision-2027-the-provisional-timeline-burgas-here-we-come/",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "RUMOUR"
   },
@@ -7694,7 +7694,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Contest",
    "source": "https://esctoday.com/209489/eurovision-2027-the-provisional-timeline-burgas-here-we-come/",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "RUMOUR"
   },
@@ -7910,7 +7910,7 @@
    "time_dublin": "NOT FOUND",
    "country": "Romania",
    "source": "https://eurovoix.com/2026/12/11/selectia-na%E1%B9%ADionala-2027-song-submissions-open-on-december-21/",
-   "verified": "2026-12-18",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -7982,8 +7982,8 @@
    "event": "San Marino: San Marino Song Contest 2027, applications close",
    "time_dublin": "NOT FOUND",
    "country": "San Marino",
-   "source": "https://eurovoix.com/calendar/",
-   "verified": "2026-12-20",
+   "source": "https://eurovoix.com/2026/12/21/san-marino-over-800-submissions-from-51-countries-to-date-for-the-san-marino-song-contest-2027/ ; https://eurovoix.com/calendar/",
+   "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
   },
@@ -8187,6 +8187,18 @@
    "time_dublin": "NOT FOUND",
    "country": "Azerbaijan",
    "source": "https://eurovoix.com/2026/12/17/azerbaijan-eurovision-2027-submission-window-open/ ; https://escxtra.com/2026/12/21/azerbaijan-opens-submission-window-for-eurovision-2027/",
+   "verified": "2026-12-28",
+   "exact": "Yes",
+   "tag": "CONFIRMED"
+  },
+  {
+   "id": "k104",
+   "date": "2026-12-28",
+   "date_label": "Mon 28 Dec",
+   "event": "Montenegro: song submissions open for Eurovision 2027",
+   "time_dublin": "NOT FOUND",
+   "country": "Montenegro",
+   "source": "https://eurovoix.com/2026/12/28/today-montenegro-launches-its-eurovision-2027-search/",
    "verified": "2026-12-28",
    "exact": "Yes",
    "tag": "CONFIRMED"
@@ -9537,8 +9549,8 @@
  "run": [
   {
    "id": "latest",
-   "at": "2026-12-28T01:40:15Z",
-   "at_label": "Mon 28 Dec 2026, 01:40 Dublin",
+   "at": "2026-12-28T07:36:59Z",
+   "at_label": "Mon 28 Dec 2026, 07:36 Dublin",
    "run_kind": "scheduled"
   },
   {
