@@ -5701,152 +5701,172 @@
   {
    "id": "it-01",
    "watch": "https://www.youtube.com/results?search_query=Salmo+Non+volevo",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_flag": "No",
+   "esc_flag": "No"
   },
   {
    "id": "it-02",
    "watch": "https://www.youtube.com/results?search_query=Emma+Sempre+sempre",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_short": "2011|Arriverà (with Modà)|2nd\n2012|Non è l'inferno|won\n2022|Ogni volta è così|6th\n2024|Apnea|14th",
+   "esc_short": "2014|La mia città|21st for Italy",
+   "nf_flag": "Yes",
+   "esc_flag": "Yes"
   },
   {
    "id": "it-03",
    "watch": "https://www.youtube.com/results?search_query=Loredana+Bert%C3%A8+Primafila",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_short": "1986|Re|9th\n1988|Io|16th\n1991|In questa città|18th\n1993|Stiamo come stiamo (with Mia Martini)|14th\n1994|Amici non ne ho|13th\n1995|Angeli & angeli|19th\n1997|Luna|20th\n2002|Dimmi che mi ami|17th\n2008|Musica e parole|disqualified\n2012|Respirare (with Gigi D'Alessio)|4th\n2019|Cosa ti aspetti da me|4th\n2024|Pazza|7th",
+   "nf_flag": "Yes",
+   "esc_flag": "No"
   },
   {
    "id": "it-04",
    "watch": "https://www.youtube.com/results?search_query=Centomilacarie+Felici+con+poco",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_flag": "No",
+   "esc_flag": "No"
   },
   {
    "id": "it-05",
    "watch": "https://www.youtube.com/results?search_query=Gaia+Bonita",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_short": "2021|Cuore amaro|19th\n2025|Chiamo io chiami tu|26th",
+   "nf_flag": "Yes",
+   "esc_flag": "No"
   },
   {
    "id": "it-06",
    "watch": "https://www.youtube.com/results?search_query=Tamango+Canzone+per+il+Festival+della+canzone",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_flag": "No",
+   "esc_flag": "No"
   },
   {
    "id": "it-07",
    "watch": "https://www.youtube.com/results?search_query=Annalisa+Anna+ti+sei+fatta+male",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_short": "2013|Scintille|9th\n2015|Una finestra tra le stelle|4th\n2016|Il diluvio universale|11th\n2018|Il mondo prima di te|3rd\n2021|Dieci|7th\n2024|Sinceramente|3rd",
+   "nf_flag": "Yes",
+   "esc_flag": "No"
   },
   {
    "id": "it-08",
    "watch": "https://www.youtube.com/results?search_query=Fresh+Mula+Grazie+al+cielo",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_flag": "No",
+   "esc_flag": "No"
   },
   {
    "id": "it-09",
    "watch": "https://www.youtube.com/results?search_query=Paola+%26+Chiara+Dov%27%C3%A8+l%27amore%3F",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_short": "1997|Amici come prima|won the newcomers section\n1998|Per te|16th\n2005|A modo mio|out before the final\n2023|Furore|17th",
+   "nf_flag": "Yes",
+   "esc_flag": "No"
   },
   {
    "id": "it-10",
    "watch": "https://www.youtube.com/results?search_query=Alfa+Milleuno",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_short": "2024|Vai!|10th",
+   "nf_flag": "Yes",
+   "esc_flag": "No"
   },
   {
    "id": "it-11",
    "watch": "https://www.youtube.com/results?search_query=Sarah+Toscano+Si+vive+di+notte",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_short": "2025|Amarcord|17th",
+   "nf_flag": "Yes",
+   "esc_flag": "No"
   },
   {
    "id": "it-12",
    "watch": "https://www.youtube.com/results?search_query=Ghali+Utopia",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_short": "2024|Casa mia|4th",
+   "nf_flag": "Yes",
+   "esc_flag": "No"
   },
   {
    "id": "it-13",
    "watch": "https://www.youtube.com/results?search_query=California+Disinnamorarsi",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_short": "2021|Fiamme negli occhi (in Coma_Cose)|20th\n2023|L'addio (in Coma_Cose)|13th\n2025|Cuoricini (in Coma_Cose)|10th",
+   "nf_flag": "Yes",
+   "esc_flag": "No"
   },
   {
    "id": "it-14",
    "watch": "https://www.youtube.com/results?search_query=Tananai+Cara+killer",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_short": "2022|Sesso occasionale|25th\n2023|Tango|5th",
+   "nf_flag": "Yes",
+   "esc_flag": "No"
   },
   {
    "id": "it-15",
    "watch": "https://www.youtube.com/results?search_query=Emma+Nolde+Faremo+pi%C3%B9+paura+di+loro",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_flag": "No",
+   "esc_flag": "No"
   },
   {
    "id": "it-16",
    "watch": "https://www.youtube.com/results?search_query=Settembre+Forse+mai%2C+respiro",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_short": "2025|Vertebre|won the newcomers section",
+   "nf_flag": "Yes",
+   "esc_flag": "No"
   },
   {
    "id": "it-17",
    "watch": "https://www.youtube.com/results?search_query=Jalisse+Dai+e+dai",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_short": "1996|Liberami|6th in the newcomers section\n1997|Fiumi di parole|won",
+   "esc_short": "1997|Fiumi di parole|4th for Italy",
+   "nf_flag": "Yes",
+   "esc_flag": "Yes"
   },
   {
    "id": "it-18",
    "watch": "https://www.youtube.com/results?search_query=Rose+Villain+Il+meteo+d%C3%A0+sole+ma+io+vedo+solo+precipitazioni+all%27orizzonte",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_short": "2024|Click boom!|23rd\n2025|Fuorilegge|19th",
+   "nf_flag": "Yes",
+   "esc_flag": "No"
   },
   {
    "id": "it-19",
    "watch": "https://www.youtube.com/results?search_query=22simba+Il+vento",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_flag": "No",
+   "esc_flag": "No"
   },
   {
    "id": "it-20",
    "watch": "https://www.youtube.com/results?search_query=The+Kolors+Tra+di+noi",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_short": "2018|Frida (mai, mai, mai)|9th\n2024|Un ragazzo una ragazza|16th\n2025|Tu con chi fai l'amore|14th",
+   "nf_flag": "Yes",
+   "esc_flag": "No"
   },
   {
    "id": "it-21",
    "watch": "https://www.youtube.com/results?search_query=Diodato+%C3%88+stato+bellissimo",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_short": "2014|Babilonia|2nd in the newcomers section\n2018|Adesso (with Roy Paci)|8th\n2020|Fai rumore|won\n2024|Ti muovi|13th",
+   "esc_short": "2020|Fai rumore|chosen for Italy, contest cancelled",
+   "nf_flag": "Yes",
+   "esc_flag": "Yes"
   },
   {
    "id": "it-22",
    "watch": "https://www.youtube.com/results?search_query=Lumiero+Ridere",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_flag": "No",
+   "esc_flag": "No"
   },
   {
    "id": "it-23",
    "watch": "https://www.youtube.com/results?search_query=Achille+Lauro+Finch%C3%A9+esistono+le+stelle",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_short": "2019|Rolls Royce|9th\n2020|Me ne frego|8th\n2022|Domenica (with Harlem Gospel Choir)|14th\n2025|Incoscienti giovani|7th",
+   "esc_short": "2022|Stripper|14th in semi-final 2, for San Marino",
+   "nf_flag": "Yes",
+   "esc_flag": "Yes"
   },
   {
    "id": "it-24",
    "watch": "https://www.youtube.com/results?search_query=Santamarea+Chiamami+temporale",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_flag": "No",
+   "esc_flag": "No"
   },
   {
    "id": "it-25",
    "watch": "https://www.youtube.com/results?search_query=Primogenito+Una+carezza+a+mano+chiusa",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_flag": "No",
+   "esc_flag": "No"
   },
   {
    "id": "lt-01",
@@ -6025,50 +6045,50 @@
    "id": "lu-01",
    "watch": "https://www.youtube.com/results?search_query=Debbie+M+Luxembourg+Song+Contest",
    "nf_flag": "No",
-   "esc_flag": "Unchecked"
+   "esc_flag": "No"
   },
   {
    "id": "lu-02",
    "watch": "https://www.youtube.com/results?search_query=Hugo+One+Luxembourg+Song+Contest",
    "nf_short": "2026|Born Again|6th",
    "nf_flag": "Yes",
-   "esc_flag": "Unchecked"
+   "esc_flag": "No"
   },
   {
    "id": "lu-03",
    "watch": "https://www.youtube.com/results?search_query=Jaya+Luxembourg+Song+Contest",
    "nf_flag": "No",
-   "esc_flag": "Unchecked"
+   "esc_flag": "No"
   },
   {
    "id": "lu-04",
    "watch": "https://www.youtube.com/results?search_query=Kim+Luxembourg+Song+Contest",
    "nf_flag": "No",
-   "esc_flag": "Unchecked"
+   "esc_flag": "No"
   },
   {
    "id": "lu-05",
    "watch": "https://www.youtube.com/results?search_query=Layso+Roy+Luxembourg+Song+Contest",
    "nf_flag": "No",
-   "esc_flag": "Unchecked"
+   "esc_flag": "No"
   },
   {
    "id": "lu-06",
    "watch": "https://www.youtube.com/results?search_query=Maya+Maunet+Luxembourg+Song+Contest",
    "nf_flag": "No",
-   "esc_flag": "Unchecked"
+   "esc_flag": "No"
   },
   {
    "id": "lu-07",
    "watch": "https://www.youtube.com/results?search_query=Patricia+Ven%C3%A2ncio+Luxembourg+Song+Contest",
    "nf_flag": "No",
-   "esc_flag": "Unchecked"
+   "esc_flag": "No"
   },
   {
    "id": "lu-08",
    "watch": "https://www.youtube.com/results?search_query=Perrine+Thomas+Luxembourg+Song+Contest",
    "nf_flag": "No",
-   "esc_flag": "Unchecked"
+   "esc_flag": "No"
   },
   {
    "id": "lv-01",
@@ -6206,51 +6226,62 @@
   },
   {
    "id": "lv-17",
+   "direct": "https://www.youtube.com/watch?v=QLEA4FHCHVg",
    "watch": "https://www.youtube.com/results?search_query=Annija+Putni%C5%86a+Higher",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_short": "2009|Angel of Mine (with Kristīna Zaharova)|2nd",
+   "nf_flag": "Yes",
+   "esc_flag": "No"
   },
   {
    "id": "lv-18",
+   "direct": "https://www.youtube.com/watch?v=qoGFsPw1Fs8",
    "watch": "https://www.youtube.com/results?search_query=Cherry+Makes+Waves+%26+Madara+Roots",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_short": "2018|Esamība (Madara)|3rd\n2020|Māras zeme (Madara)|out at the auditions",
+   "nf_flag": "Yes",
+   "esc_flag": "No"
   },
   {
    "id": "lv-19",
+   "direct": "https://www.youtube.com/watch?v=FE_2i2rPwao",
    "watch": "https://www.youtube.com/results?search_query=Danny+Silver+Freak+Show",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_flag": "No",
+   "esc_flag": "No"
   },
   {
    "id": "lv-20",
+   "direct": "https://www.youtube.com/watch?v=IAAEWoatR5M",
    "watch": "https://www.youtube.com/results?search_query=Medus+Ac%C4%ABm+tav%C4%93j%C4%81m",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_short": "2024|Kur? (in Vēstulēs)|2nd",
+   "nf_flag": "Yes",
+   "esc_flag": "No"
   },
   {
    "id": "lv-21",
+   "direct": "https://www.youtube.com/watch?v=EfOUh3CRLkQ",
    "watch": "https://www.youtube.com/results?search_query=P%C4%97rle+Diva",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_flag": "No",
+   "esc_flag": "No"
   },
   {
    "id": "lv-22",
+   "direct": "https://www.youtube.com/watch?v=qHmAba2N_rE",
    "watch": "https://www.youtube.com/results?search_query=Rick+Feds+%26+Anodyne+Lose+It+All",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_flag": "No",
+   "esc_flag": "No"
   },
   {
    "id": "lv-23",
+   "direct": "https://www.youtube.com/watch?v=lj2xeZPVN_8",
    "watch": "https://www.youtube.com/results?search_query=Signia+Overgrown",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_flag": "No",
+   "esc_flag": "No"
   },
   {
    "id": "lv-24",
+   "direct": "https://www.youtube.com/watch?v=3qRC5Cst5YM",
    "watch": "https://www.youtube.com/results?search_query=Whack%21+Night+Ride",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_flag": "No",
+   "esc_flag": "No"
   },
   {
    "id": "md-01",
@@ -6287,8 +6318,9 @@
   {
    "id": "md-05",
    "watch": "https://www.youtube.com/results?search_query=DoReDoS+Bara+Bai-Ra",
+   "nf_short": "2015|Maricica|6th\n2016|FunnyFolk|4th\n2018|My Lucky Day|won",
    "esc_short": "2018|My Lucky Day (as DoReDoS)|10th in the final",
-   "nf_flag": "Unchecked",
+   "nf_flag": "Yes",
    "esc_flag": "Yes"
   },
   {
@@ -6415,9 +6447,11 @@
   },
   {
    "id": "pl-01",
+   "direct": "https://www.youtube.com/watch?v=S-kIIzF2WZA",
    "watch": "https://www.youtube.com/results?search_query=Pawbeats+ft.+Justyna+Steczkowska+%26+Kizo+Polska+gurom",
+   "nf_short": "2024|Witch-er Tarohoro (Justyna Steczkowska)|2nd\n2025|Gaja (Justyna Steczkowska)|won",
    "esc_short": "2025||14th in the final",
-   "nf_flag": "Unchecked",
+   "nf_flag": "Yes",
    "esc_flag": "Yes"
   },
   {
@@ -6442,7 +6476,7 @@
    "apple": "https://music.apple.com/ie/album/crawling-out-feat-olica/6828483897?i=6828483899",
    "watch": "https://www.youtube.com/results?search_query=Emmeth+%26+Olica+Crawling+out",
    "nf_flag": "No",
-   "esc_flag": "Unchecked"
+   "esc_flag": "No"
   },
   {
    "id": "pl-05",
@@ -6470,7 +6504,7 @@
    "watch": "https://www.youtube.com/results?search_query=Marie+This+playground+is+not+mine+but+I%27ll+make+it+so",
    "nf_short": "A “Marien” came 10th in the 2025 final (“Can't Hide”). Probably a different person; not confirmed.",
    "nf_flag": "Maybe",
-   "esc_flag": "Unchecked"
+   "esc_flag": "No"
   },
   {
    "id": "pl-09",
@@ -6485,7 +6519,7 @@
    "id": "pl-10",
    "watch": "https://www.youtube.com/results?search_query=Ola+Hamilton+Time+for+a+miracle",
    "nf_flag": "No",
-   "esc_flag": "Unchecked"
+   "esc_flag": "No"
   },
   {
    "id": "pl-11",
@@ -6549,13 +6583,13 @@
    "direct": "https://www.youtube.com/watch?v=qOCX9HEUv1w",
    "watch": "https://www.youtube.com/results?search_query=Emmeth+%26+Olica+Crawling+Out",
    "nf_flag": "No",
-   "esc_flag": "Unchecked"
+   "esc_flag": "No"
   },
   {
    "id": "pl-20",
    "watch": "https://www.youtube.com/results?search_query=Karolina+Leszko+Do+I+Ever+Cross+Your+Mind",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_flag": "No",
+   "esc_flag": "No"
   },
   {
    "id": "pt-01",
@@ -6856,50 +6890,53 @@
   {
    "id": "ua-01",
    "watch": "https://www.youtube.com/results?search_query=Epolets+Idealy",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_flag": "No",
+   "esc_flag": "No"
   },
   {
    "id": "ua-02",
    "watch": "https://www.youtube.com/results?search_query=Folkulaka+Sweet+Summer+Child",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_flag": "No",
+   "esc_flag": "No"
   },
   {
    "id": "ua-03",
    "watch": "https://www.youtube.com/results?search_query=Ganna+Baba",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_flag": "No",
+   "esc_flag": "No"
   },
   {
    "id": "ua-04",
    "watch": "https://www.youtube.com/results?search_query=Kazhanna+On+and+On",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_flag": "No",
+   "esc_flag": "No"
   },
   {
    "id": "ua-05",
+   "direct": "https://www.youtube.com/watch?v=1-Lcnr39xJ8",
    "watch": "https://www.youtube.com/results?search_query=Melos+Vodoyu",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_flag": "No",
+   "esc_flag": "No"
   },
   {
    "id": "ua-06",
    "watch": "https://www.youtube.com/results?search_query=Skylerr+Nene",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_short": "2024|Time Is Running Out|7th",
+   "nf_flag": "Yes",
+   "esc_flag": "No"
   },
   {
    "id": "ua-07",
    "watch": "https://www.youtube.com/results?search_query=Stasya+Kolyskova",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_short": "A Stasya came 4th in the 2024 online vote and missed the final. Not confirmed as the same person.",
+   "nf_flag": "Maybe",
+   "esc_flag": "No"
   },
   {
    "id": "ua-08",
    "watch": "https://www.youtube.com/results?search_query=Vlad+Darwin+Compass+Rose",
-   "nf_flag": "Unchecked",
-   "esc_flag": "Unchecked"
+   "nf_flag": "No",
+   "esc_flag": "No"
   }
  ],
  "calendar": [
