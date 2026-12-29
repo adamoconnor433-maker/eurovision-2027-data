@@ -9,3 +9,5 @@ It is an unofficial fan project, not connected with the EBU or the contest. Sche
 `contests.json` holds the results of contests held since December 2026, what is known about the next ones, and who sings in which semi-final once that is drawn.
 
 `export.py`, `artists.py` and `contests.py` build the files and refuse to write one that looks wrong.
+
+`news.json` holds short news articles that Claude writes in its own words, each with links to its sources. Nobody checks them first. `news.py` refuses an article that breaks its rules.
