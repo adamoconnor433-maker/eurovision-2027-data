@@ -453,5 +453,117 @@
     "about": "The 30 acts, heat by heat"
    }
   ]
+ },
+ {
+  "id": "2026-11-14-philippines-carmelle-wins-asia",
+  "date": "2026-11-14",
+  "title": "Carmelle wins the first Eurovision Asia for the Philippines",
+  "summary": "“Sobra-Sobra” topped both the jury and public votes in Bangkok, finishing well ahead of Thailand and Vietnam.",
+  "topic": "Eurovision Asia",
+  "sure": "confirmed",
+  "result": true,
+  "contest": "asia-2026",
+  "countries": [
+   "Philippines",
+   "Thailand",
+   "Vietnam"
+  ],
+  "artists": [
+   {
+    "name": "Carmelle",
+    "country": "Philippines"
+   }
+  ],
+  "body": [
+   "The first Eurovision Song Contest Asia has a winner: Carmelle of the Philippines. “Sobra-Sobra” took the title in Bangkok on 14 November with 211 points, 93 from juries and 118 from the public.",
+   "Thailand’s MANG x DAOU came second with “Aroma” on 170 points, and Vietnam’s Tóc Tiên third with “EM TIÊN” on 164. Eleven countries competed, and the audience vote made up half of the result.",
+   "The winning song is credited to the writers Nica del Rosario and Mat Olavides. No date or host city for a second edition was given with the result."
+  ],
+  "sources": [
+   {
+    "name": "EBU",
+    "url": "https://www.ebu.ch/news/2026/11/winner-inaugural-eurovision-song-contest-asia-2026-in-bangkok",
+    "about": "The organiser’s results, points and voting"
+   },
+   {
+    "name": "Eurovisionworld",
+    "url": "https://eurovisionworld.com/esc/philippines-wins-eurovision-asia-2026",
+    "about": "The winner and the songwriters"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-04-cyprus-george-perris-for-burgas",
+  "date": "2026-11-04",
+  "title": "George Perris will sing for Cyprus at Eurovision 2027",
+  "summary": "Broadcaster CyBC picked the singer internally. Viewers and a jury will choose the song at a final on 6 February.",
+  "topic": "Artist",
+  "sure": "confirmed",
+  "result": false,
+  "contest": "",
+  "countries": [
+   "Cyprus"
+  ],
+  "artists": [
+   {
+    "name": "George Perris",
+    "country": "Cyprus"
+   }
+  ],
+  "body": [
+   "Cyprus has chosen its singer. Public broadcaster CyBC announced on 4 November that George Perris will represent the island at Eurovision 2027 in Burgas. The choice was made internally.",
+   "The song is a separate decision. Writers had until 13 December to send entries, and more than 100 had arrived by late November. A committee, with Perris involved, is to shortlist three to five songs.",
+   "Perris will face that choice on stage at a national final on 6 February 2027, where jury and public votes decide. It is Cyprus’s first national selection since 2015."
+  ],
+  "sources": [
+   {
+    "name": "SigmaLive",
+    "url": "https://en.sigmalive.com/george-perris-to-represent-cyprus-in-eurovision-2027/",
+    "about": "CyBC’s announcement of George Perris"
+   },
+   {
+    "name": "ESCBEAT",
+    "url": "https://escbeat.com/2026/11/27/cyprus-the-eurovision-2027-national-selection-set-for-february-6/",
+    "about": "The song search, final date and voting"
+   }
+  ]
+ },
+ {
+  "id": "2026-10-24-armenia-wins-junior-eurovision",
+  "date": "2026-10-24",
+  "title": "Armenia’s Naré wins Junior Eurovision 2026 with “Boo!”",
+  "summary": "Naré took the trophy in Malta with 202 points, ahead of Spain and France. It is Armenia’s third win.",
+  "topic": "Junior Eurovision",
+  "sure": "confirmed",
+  "result": true,
+  "contest": "jesc-2026",
+  "countries": [
+   "Armenia",
+   "Spain",
+   "France"
+  ],
+  "artists": [
+   {
+    "name": "Naré",
+    "country": "Armenia"
+   }
+  ],
+  "body": [
+   "Armenia has won Junior Eurovision 2026. Naré came out on top with “Boo!” on 24 October in Ta’ Qali, Malta, scoring 202 points.",
+   "Spain’s Lucas Paulano was second with 184 points and France’s Alec third with 165. Sixteen countries took part, and the result was split evenly between national juries and an online public vote.",
+   "It is Armenia’s third Junior Eurovision victory, after 2010 and 2021."
+  ],
+  "sources": [
+   {
+    "name": "Aussievision",
+    "url": "https://www.aussievision.net/post/junior-eurovision-2026-winner-and-full-results-revealed",
+    "about": "Full top results, voting split and Armenia’s past wins"
+   },
+   {
+    "name": "FórmulaTV",
+    "url": "https://www.formulatv.com/noticias/armenia-gana-eurovision-junior-2026-lucas-paulano-138590/",
+    "about": "The winner, top three, date and venue"
+   }
+  ]
  }
 ]
