@@ -355,6 +355,53 @@
   ]
  },
  {
+  "id": "2026-12-04-canada-talk-first-eurovision-act",
+  "date": "2026-12-04",
+  "title": "TALK will be Canada’s first Eurovision act",
+  "summary": "Canadians picked the Ottawa singer-songwriter by public vote to lead the country’s debut in Burgas. His song is still to come.",
+  "topic": "Artist",
+  "sure": "confirmed",
+  "result": true,
+  "contest": "",
+  "countries": [
+   "Canada"
+  ],
+  "artists": [
+   {
+    "name": "TALK (Nicholas Durocher)",
+    "country": "Canada"
+   }
+  ],
+  "body": [
+   "Canada has its first Eurovision act. TALK, whose real name is Nicholas Durocher, won the public vote called Canada’s Choice, and the news came on 4 December at a sold-out show in his home town of Ottawa.",
+   "CBC/Radio-Canada had received 325 applications, and a jury narrowed the field to five: TALK, William Cloutier, Josiane, Rêve and Tyler Shaw. The public then had the final say, casting nearly 600,000 votes between 27 October and 5 November.",
+   "TALK broke through in 2021 with “Run Away to Mars” and won the Juno Award for breakthrough artist of the year in 2024. His concept album The Ballad of Ozzy Moon is due in early 2027.",
+   "The vote chose the artist, not the song. TALK will now work on an original entry with a creative team that will also help with staging and performance. No release date has been given. Eurovision takes place in Burgas, with semi-finals on 11 and 13 May and the final on 15 May 2027."
+  ],
+  "sources": [
+   {
+    "name": "CBC/Radio-Canada Media Centre",
+    "url": "https://mediacentre.cbc.ca/announcement/5778/canada-has-spoken-talk-to-represent-the-country-at-the-eurovision-song-contest-2027/",
+    "about": "The broadcaster’s announcement that TALK won"
+   },
+   {
+    "name": "CBC/Radio-Canada Media Centre",
+    "url": "https://mediacentre.cbc.ca/announcement/5762/eurovision-song-contest-2027-it-s-up-to-the-public-to-choose-canada-s-representative/",
+    "about": "The five finalists and how the vote worked"
+   },
+   {
+    "name": "Barrie 360 (The Canadian Press)",
+    "url": "https://barrie360.com/talk-representing-canada-eurovision-2027/",
+    "about": "Report from the reveal in Ottawa"
+   },
+   {
+    "name": "NOW Toronto",
+    "url": "https://nowtoronto.com/music/talk-canada-eurovision-2027-interview/",
+    "about": "Interview with TALK and the contest dates"
+   }
+  ]
+ },
+ {
   "id": "2026-12-02-united-kingdom-sends-kamille",
   "date": "2026-12-02",
   "title": "Kamille will sing for the United Kingdom in Burgas",
