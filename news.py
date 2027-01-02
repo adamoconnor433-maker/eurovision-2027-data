@@ -19,7 +19,7 @@ import urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "news.json")
-KEYS = "id date title summary topic sure result contest countries artists body sources".split()
+KEYS = "id date title summary topic sure result contest countries artists body heads sources".split()
 TOPICS = ("Artist", "Song", "National final", "Taking part", "Burgas 2027", "Junior Eurovision", "Eurovision Asia", "Eurovision")
 SEASON, KEEP = dt.date(2026, 9, 1), 200
 PRIVATE = re.compile(r"\b(the user|user's|the owner|hub owner|macbook|laptop)\b|claude\.ai|[\w.+-]+@[\w-]+\.\w+", re.I)
@@ -119,7 +119,7 @@ def todo(backlog):
         print(json.dumps({"date": str(when), "country": country, "fact": what[:600], "links": where}, ensure_ascii=False))
     print("NEWEST ARTICLES, do not write these again:")
     for a in news[:30]:
-        print(f"{a['date']} {a['id']}: {a['title']}")
+        print(f"{a['date']} {a['id']}: {a['title']}" + ("" if a.get("heads") else "  (SHORT: still in the old form)"))
 
 
 def text(where, value, low, high):
@@ -175,9 +175,16 @@ def add(path, backlog):
         stop(f"id must be {new['date']}- and two to ten plain words, such as {new['date']}-montenegro-opens-submissions")
     text("title", new["title"], 12, 90)
     text("summary", new["summary"], 50, 220)
-    items("body", new["body"], 1, 6)
+    items("body", new["body"], 3, 9)
     for p in new["body"]:
-        text("body", p, 40, 650)
+        text("body", p, 40, 700)
+    items("heads", new["heads"], len(new["body"]), len(new["body"]))
+    for h in new["heads"]:
+        if h != "":
+            text("heads", h, 4, 48)
+    named = [h.lower() for h in new["heads"] if h]
+    if new["heads"][0] or len(set(named)) != len(named) or len(named) < (2 if len(new["body"]) > 4 else 1):
+        stop("heads has one item for each paragraph: \"\" for the first one and wherever no new part starts, and at least one heading (two when there are more than four paragraphs), each different")
     if new["topic"] not in TOPICS:
         stop("topic must be one of: " + ", ".join(TOPICS))
     if new["sure"] not in ("confirmed", "reported"):
