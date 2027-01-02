@@ -1,5 +1,36 @@
 [
  {
+  "id": "2026-12-31-burgas-opens-volunteer-applications",
+  "date": "2026-12-31",
+  "title": "Burgas opens applications for Eurovision 2027 volunteers",
+  "summary": "The first call is for delegation hosts who will look after visiting artists and their teams. You can apply until 15 January.",
+  "topic": "Burgas 2027",
+  "sure": "confirmed",
+  "result": false,
+  "contest": "esc-2027",
+  "countries": [
+   "Bulgaria"
+  ],
+  "artists": [],
+  "body": [
+   "Burgas has started looking for volunteers for Eurovision 2027. This first round is for delegation hosts, who will look after the artists and teams visiting from other countries, helping with daily schedules, accommodation, translation and transport to rehearsals and live shows.",
+   "Applicants need to be at least 18 and have a high level of Bulgarian and English. Knowing Burgas and speaking other languages is a plus. The role is unpaid, and people from outside the city cover their own travel and places to stay. Hosts are needed from 29 April to 16 May.",
+   "Applications go through the ihelp.bg platform until 15 January. Burgas Municipality, the Ministry of Youth and Sports and the broadcaster BNT choose the team, with interviews online or in person. Those picked must attend a meeting in Burgas on 7 March. The semi-finals are on 11 and 13 May and the final on 15 May."
+  ],
+  "sources": [
+   {
+    "name": "BNT",
+    "url": "https://bnt.bg/evroviziya/novini/4295321520",
+    "about": "The host broadcaster’s announcement of the volunteer call"
+   },
+   {
+    "name": "BNT News",
+    "url": "https://bntnews.bg/news/the-first-stage-of-volunteer-recruitment-for-the-eurovision-song-contest-2027-in-burgas-has-begun-1429847news.html",
+    "about": "The dates hosts are needed and how selection works"
+   }
+  ]
+ },
+ {
   "id": "2026-12-28-montenegro-opens-song-call",
   "date": "2026-12-28",
   "title": "Montenegro opens the search for its 2027 song",
